@@ -12,9 +12,9 @@
 **Evidence:** screenshots of each partner's written reply kept by the team – add them as `doc/partner-proof-chefbox.png` and `doc/partner-proof-rqaq.png`, with personal phone numbers hidden.
 
 
-## Dhafra Passport stamps (QR) – on hold
+## Dhafra Passport stamps (QR)
 
-The passport is hidden on the site (`PASS_ON=false` in `index.html`) until partners confirm they will display the QR code and what reward they offer. The code and posters are ready.
+The passport is live on the site. Partners still need to confirm they will display the QR code and what reward they offer.
 
 Each festival food partner has a printable A5 poster in `doc/qr/`. Scanning it opens TripMate and adds that partner's stamp to the visitor's Dhafra Passport (one stamp per partner per day).
 
