@@ -1,0 +1,132 @@
+{
+ "collection": "partners",
+ "schema_version": 1,
+ "records": [
+  {
+   "type": "partner",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "maps_url": null
+   },
+   "ages": {
+    "kids": true,
+    "teens": true,
+    "adults": true,
+    "seniors": true
+   },
+   "dates": [
+    {
+     "start": "2026-12-11",
+     "end": "2027-01-02"
+    }
+   ],
+   "months": [
+    12,
+    1
+   ],
+   "booking_url": null,
+   "phone": "+971 55 374 0809",
+   "instagram": null,
+   "local_business": true,
+   "partner": true,
+   "status": "verified",
+   "verified": "2026-12-14",
+   "planner": null,
+   "hours": null,
+   "id": "pt-chefbox",
+   "category": "dining",
+   "name": {
+    "en": "The Chef Box",
+    "ar": "ذا شيف بوكس"
+   },
+   "description": {
+    "en": "Restaurant (est. 2018) serving breakfast and home-style dishes. Breakfast: paratha AED 5–10, shakshouka AED 20, foul AED 25, fried eggs AED 15, karak AED 5, red tea AED 3. Mains (kabsa, butter chicken, chicken biryani, meat or chicken machboos, macaroni): prices not listed.",
+    "ar": "مطعم (منذ 2018) يقدّم الريوق والأطباق الشعبية. الريوق: براتا 5–10 دراهم، شكشوكة 20، فول 25، بيض مقلي 15، كرك 5، شاي حمر 3. الأطباق الرئيسية (كبسة، بتر جكن، برياني دياي، مجبوس لحم أو دياي، معكرونة): الأسعار غير مذكورة."
+   },
+   "area": {
+    "en": "Liwa Al Dhafra Festival only (11 Dec 2026 – 2 Jan 2027)",
+    "ar": "مهرجان ليوا الظفرة فقط (11 ديسمبر 2026 – 2 يناير 2027)"
+   },
+   "interests": [
+    "food"
+   ],
+   "price": {
+    "min": 3,
+    "max": 25,
+    "currency": "AED",
+    "unit": "item",
+    "note": "Breakfast menu supplied by the business. Main dish prices not listed."
+   },
+   "notes": "Menu and contact supplied by the business on 2026-12-14. Written consent screenshot to be added. Team confirmed on 2026-12-14 that the business is present in Liwa during the festival only.",
+   "sources": [
+    {
+     "title": "Menu supplied by the business",
+     "publisher": "The Chef Box (partner)",
+     "type": "partner",
+     "url": null
+    }
+   ]
+  },
+  {
+   "type": "partner",
+   "location": {
+    "lat": null,
+    "lng": null,
+    "maps_url": null
+   },
+   "ages": {
+    "kids": true,
+    "teens": true,
+    "adults": true,
+    "seniors": true
+   },
+   "dates": [
+    {
+     "start": "2026-12-11",
+     "end": "2027-01-02"
+    }
+   ],
+   "months": [
+    12,
+    1
+   ],
+   "booking_url": null,
+   "phone": "+971 54 448 1475",
+   "instagram": "@rqaq_house",
+   "local_business": true,
+   "partner": true,
+   "status": "verified",
+   "verified": "2026-12-14",
+   "planner": null,
+   "hours": null,
+   "id": "pt-rqaq",
+   "category": "dining",
+   "name": {
+    "en": "Rqaq House",
+    "ar": "رقاق هاوس"
+   },
+   "description": {
+    "en": "Emirati breakfast brand (est. 2017): fresh rqaq bread with cheese, egg, Oman chips or honey; khameer; chebab with saffron and cardamom; luqaimat with date syrup; karak.",
+    "ar": "علامة فطور إماراتي (منذ 2017): خبز رقاق طازج بالجبن أو البيض أو بطاطس عمان أو العسل، وخمير، وجباب بالزعفران والهيل، ولقيمات بدبس التمر، وكرك."
+   },
+   "area": {
+    "en": "At Liwa Al Dhafra Festival only (11 Dec 2026 – 2 Jan 2027). Regular branches: Al Nahyan, Bani Yas East, MBZ City (Abu Dhabi); Talabat cloud kitchens in Al Shamkha, Al Barsha 3, Al Muteena",
+    "ar": "في مهرجان ليوا الظفرة فقط (11 ديسمبر 2026 – 2 يناير 2027). الفروع الدائمة: آل نهيان، بني ياس شرق، مدينة محمد بن زايد (أبوظبي)؛ مطابخ طلبات في الشامخة والبرشاء 3 والمطينة"
+   },
+   "interests": [
+    "food"
+   ],
+   "price": null,
+   "notes": "Details from the business's corporate profile, supplied on 2026-12-14. Prices not listed. Written consent screenshot to be added. Team confirmed on 2026-12-14 that the business is present in Liwa during the festival only.",
+   "sources": [
+    {
+     "title": "Rqaq House corporate profile 2025 (supplied by the business)",
+     "publisher": "Rqaq House (partner)",
+     "type": "partner",
+     "url": null
+    }
+   ]
+  }
+ ]
+}

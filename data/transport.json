@@ -1,0 +1,217 @@
+{
+ "collection": "transport",
+ "schema_version": 1,
+ "verified": "2026-12-10",
+ "records": [
+  {
+   "id": "tr-etihad-rail-liwa",
+   "type": "transport",
+   "category": "train",
+   "name": {
+    "en": "Etihad Rail: Abu Dhabi – Liwa",
+    "ar": "قطار الاتحاد: أبوظبي – ليوا"
+   },
+   "description": {
+    "en": "Liwa station opened 30 Nov 2026. Abu Dhabi (Mohamed bin Zayed City station) to Liwa takes 1 h 20 min with a stop at Madinat Zayed. During the festival (about 9 Dec – 3 Jan) 8 trains a day run, 4 each way. Flexible pricing.",
+    "ar": "افتُتحت محطة ليوا في 30 نوفمبر 2026. الرحلة من أبوظبي (محطة مدينة محمد بن زايد) إلى ليوا تستغرق ساعة و20 دقيقة مع توقف في مدينة زايد. خلال المهرجان (نحو 9 ديسمبر – 3 يناير) تعمل 8 رحلات يومياً، 4 في كل اتجاه. الأسعار مرنة."
+   },
+   "area": {
+    "en": "Abu Dhabi ↔ Liwa",
+    "ar": "أبوظبي ↔ ليوا"
+   },
+   "location": {
+    "lat": null,
+    "lng": null,
+    "maps_url": null
+   },
+   "interests": [],
+   "ages": {
+    "kids": null,
+    "teens": null,
+    "adults": null,
+    "seniors": null
+   },
+   "price": {
+    "min": 59,
+    "max": 149,
+    "currency": "AED",
+    "unit": "person, one way",
+    "note": "From AED 59 Comfort / AED 149 Premium (Gulf News). Another Gulf News report said AED 90 / 200 – fares vary with demand."
+   },
+   "hours": null,
+   "dates": null,
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "booking_url": "https://www.etihadrail.ae",
+   "phone": "800 7245",
+   "local_business": false,
+   "partner": false,
+   "status": "verified",
+   "notes": null,
+   "sources": [
+    {
+     "title": "Etihad Rail to Liwa and Madinat Zayed: ticket prices, train times and how to book",
+     "publisher": "Gulf News",
+     "type": "news",
+     "url": "https://gulfnews.com/uae/transport/etihad-rail-liwa-madinat-zayed-ticket-prices-train-times-1.500765486"
+    },
+    {
+     "title": "Sheikh Hamdan bin Zayed inaugurates Etihad Rail's Liwa, Madinat Zayed stations (WAM)",
+     "publisher": "Khaleej Times / WAM",
+     "type": "news",
+     "url": "https://www.khaleejtimes.com/uae/transport/liwa-madinat-zayed-stations-inauguration"
+    },
+    {
+     "title": "Etihad Rail to run 8 daily Abu Dhabi–Liwa train trips for festival until Jan 3",
+     "publisher": "Khaleej Times",
+     "type": "news",
+     "url": "https://www.khaleejtimes.com/uae/transport/etihad-rail-8-daily-train-trips-liwa-festival-abu-dhabi"
+    }
+   ],
+   "verified": "2026-12-10",
+   "planner": null
+  },
+  {
+   "id": "tr-etihad-rail-mz",
+   "type": "transport",
+   "category": "train",
+   "name": {
+    "en": "Etihad Rail: Abu Dhabi – Madinat Zayed",
+    "ar": "قطار الاتحاد: أبوظبي – مدينة زايد"
+   },
+   "description": {
+    "en": "Abu Dhabi to Madinat Zayed 52 min non-stop (from AED 49 Comfort / AED 139 Premium). Madinat Zayed to Liwa 26 min (from AED 19 / 49).",
+    "ar": "من أبوظبي إلى مدينة زايد 52 دقيقة دون توقف (من 49 درهماً للدرجة المريحة و139 للممتازة). ومن مدينة زايد إلى ليوا 26 دقيقة (من 19 / 49 درهماً)."
+   },
+   "area": {
+    "en": "Abu Dhabi ↔ Madinat Zayed",
+    "ar": "أبوظبي ↔ مدينة زايد"
+   },
+   "location": {
+    "lat": null,
+    "lng": null,
+    "maps_url": null
+   },
+   "interests": [],
+   "ages": {
+    "kids": null,
+    "teens": null,
+    "adults": null,
+    "seniors": null
+   },
+   "price": {
+    "min": 49,
+    "max": 139,
+    "currency": "AED",
+    "unit": "person, one way",
+    "note": "Flexible pricing."
+   },
+   "hours": null,
+   "dates": null,
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "booking_url": "https://www.etihadrail.ae",
+   "phone": null,
+   "local_business": false,
+   "partner": false,
+   "status": "verified",
+   "notes": null,
+   "sources": [
+    {
+     "title": "Etihad Rail to Liwa and Madinat Zayed: ticket prices, train times and how to book",
+     "publisher": "Gulf News",
+     "type": "news",
+     "url": "https://gulfnews.com/uae/transport/etihad-rail-liwa-madinat-zayed-ticket-prices-train-times-1.500765486"
+    }
+   ],
+   "verified": "2026-12-10",
+   "planner": null
+  },
+  {
+   "id": "tr-road-auh-moreeb",
+   "type": "transport",
+   "category": "road",
+   "name": {
+    "en": "By car: Abu Dhabi – Tal Moreeb",
+    "ar": "بالسيارة: أبوظبي – تل مرعب"
+   },
+   "description": {
+    "en": "About two and a half hours south of Abu Dhabi city; paved road to the dune's base.",
+    "ar": "نحو ساعتين ونصف جنوب مدينة أبوظبي، وطريق معبّد حتى قاعدة الكثيب."
+   },
+   "area": {
+    "en": "Abu Dhabi → Tal Moreeb",
+    "ar": "أبوظبي ← تل مرعب"
+   },
+   "location": {
+    "lat": null,
+    "lng": null,
+    "maps_url": null
+   },
+   "interests": [],
+   "ages": {
+    "kids": null,
+    "teens": null,
+    "adults": null,
+    "seniors": null
+   },
+   "price": null,
+   "hours": null,
+   "dates": null,
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "booking_url": null,
+   "phone": null,
+   "local_business": false,
+   "partner": false,
+   "status": "verified",
+   "notes": null,
+   "sources": [
+    {
+     "title": "Tel Moreeb",
+     "publisher": "Experience Abu Dhabi (DCT Abu Dhabi)",
+     "type": "official",
+     "url": "https://visitabudhabi.ae/en/things-to-do/nature-and-wildlife/natural-wonders/tel-moreeb"
+    }
+   ],
+   "verified": "2026-12-10",
+   "planner": null
+  }
+ ]
+}

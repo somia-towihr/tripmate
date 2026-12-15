@@ -1,0 +1,154 @@
+{
+ "collection": "attractions",
+ "schema_version": 1,
+ "verified": "2026-12-10",
+ "records": [
+  {
+   "id": "at-tal-moreeb",
+   "type": "attraction",
+   "category": "nature",
+   "name": {
+    "en": "Tal Moreeb (Moreeb Dune)",
+    "ar": "تل مرعب"
+   },
+   "description": {
+    "en": "One of the UAE's tallest dunes, over 300 m with a 50-degree slope. Open all year by a paved road to its base. Climbing on foot is strenuous; many visitors stop partway. Best light at sunrise and sunset.",
+    "ar": "من أعلى الكثبان في الإمارات بارتفاع يزيد على 300 متر وانحدار 50 درجة. مفتوح طوال العام عبر طريق معبّد حتى قاعدته. تسلّقه سيراً مُتعب ويتوقف كثيرون في منتصفه. أجمل ضوء عند الشروق والغروب."
+   },
+   "area": {
+    "en": "Tal Moreeb, Liwa",
+    "ar": "تل مرعب، ليوا"
+   },
+   "location": {
+    "lat": null,
+    "lng": null,
+    "maps_url": null
+   },
+   "interests": [
+    "dune",
+    "photo"
+   ],
+   "ages": {
+    "kids": null,
+    "teens": null,
+    "adults": null,
+    "seniors": null
+   },
+   "price": null,
+   "hours": null,
+   "dates": null,
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "booking_url": null,
+   "phone": null,
+   "local_business": false,
+   "partner": false,
+   "status": "verified",
+   "notes": "Around 2.5 hours from Abu Dhabi. Price not stated.",
+   "sources": [
+    {
+     "title": "Tel Moreeb",
+     "publisher": "Experience Abu Dhabi (DCT Abu Dhabi)",
+     "type": "official",
+     "url": "https://visitabudhabi.ae/en/things-to-do/nature-and-wildlife/natural-wonders/tel-moreeb"
+    }
+   ],
+   "verified": "2026-12-10",
+   "planner": {
+    "slot": "sunset",
+    "zone": "moreeb",
+    "effort": 2,
+    "groups": [
+     "family",
+     "couple",
+     "friends",
+     "solo"
+    ],
+    "duration_min": 60
+   }
+  },
+  {
+   "id": "at-sir-bani-yas",
+   "type": "attraction",
+   "category": "nature",
+   "name": {
+    "en": "Sir Bani Yas Island & Arabian Wildlife Park",
+    "ar": "جزيرة صير بني ياس ومحمية الحياة البرية العربية"
+   },
+   "description": {
+    "en": "Over 17,000 free-roaming animals (oryx, gazelles, giraffes, cheetahs). Drive to Jebel Dhanna Jetty (about 2 h from Abu Dhabi), then a free 20–25 min boat. No general entry fee; costs depend on activities. Day visits must be booked about a month ahead.",
+    "ar": "أكثر من 17,000 حيوان طليق (المها والغزلان والزرافات والفهود). القيادة إلى رصيف جبل الظنة (نحو ساعتين من أبوظبي) ثم قارب مجاني لمدة 20–25 دقيقة. لا رسوم دخول عامة والتكلفة حسب الأنشطة، وتُحجز الزيارات اليومية قبل نحو شهر."
+   },
+   "area": {
+    "en": "Sir Bani Yas Island, Al Dhafra",
+    "ar": "جزيرة صير بني ياس، الظفرة"
+   },
+   "location": {
+    "lat": null,
+    "lng": null,
+    "maps_url": null
+   },
+   "interests": [
+    "photo",
+    "calm"
+   ],
+   "ages": {
+    "kids": true,
+    "teens": true,
+    "adults": true,
+    "seniors": null
+   },
+   "price": null,
+   "hours": null,
+   "dates": null,
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "booking_url": null,
+   "phone": null,
+   "local_business": false,
+   "partner": false,
+   "status": "verified",
+   "notes": null,
+   "sources": [
+    {
+     "title": "Sir Bani Yas Island",
+     "publisher": "Experience Abu Dhabi (DCT Abu Dhabi)",
+     "type": "official",
+     "url": "https://visitabudhabi.ae/en/where-to-go/islands/sir-bani-yas-island"
+    },
+    {
+     "title": "Arabian Wildlife Park",
+     "publisher": "Experience Abu Dhabi (DCT Abu Dhabi)",
+     "type": "official",
+     "url": "https://visitabudhabi.ae/en/things-to-do/nature-and-wildlife/wildlife/arabian-wildlife-park"
+    }
+   ],
+   "verified": "2026-12-10",
+   "planner": null
+  }
+ ]
+}

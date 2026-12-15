@@ -1,0 +1,1635 @@
+{
+ "collection": "events",
+ "schema_version": 1,
+ "verified": "2026-12-10",
+ "records": [
+  {
+   "id": "ev-liwa-festival-2027",
+   "type": "event",
+   "category": "festival",
+   "name": {
+    "en": "Liwa International Festival 2027",
+    "ar": "مهرجان ليوا الدولي 2027"
+   },
+   "description": {
+    "en": "Winter festival around Tal Moreeb with motorsport, heritage, Liwa Village and family activities. Organised by DCT Abu Dhabi with Liwa Sports Club and partners.",
+    "ar": "مهرجان شتوي حول تل مرعب يضم رياضة السيارات والتراث وقرية ليوا وأنشطة عائلية، تنظمه دائرة الثقافة والسياحة – أبوظبي بالتعاون مع نادي ليوا الرياضي وشركاء آخرين."
+   },
+   "area": {
+    "en": "Tal Moreeb, Liwa",
+    "ar": "تل مرعب، ليوا"
+   },
+   "location": {
+    "lat": null,
+    "lng": null,
+    "maps_url": null
+   },
+   "interests": [
+    "fest",
+    "her",
+    "dune",
+    "photo"
+   ],
+   "ages": {
+    "kids": null,
+    "teens": null,
+    "adults": null,
+    "seniors": null
+   },
+   "price": null,
+   "hours": {
+    "en": "4:00 PM – 12:00 AM (festival)",
+    "ar": "4:00 مساءً – 12:00 منتصف الليل (المهرجان)"
+   },
+   "dates": [
+    {
+     "start": "2026-12-11",
+     "end": "2027-01-02"
+    }
+   ],
+   "months": [
+    12,
+    1
+   ],
+   "booking_url": null,
+   "phone": null,
+   "local_business": false,
+   "partner": false,
+   "status": "verified",
+   "notes": "General admission price not confirmed on an official page; some attractions are ticketed.",
+   "sources": [
+    {
+     "title": "Liwa International Festival 2027 to take place in Al Dhafra Region",
+     "publisher": "Abu Dhabi Media Office",
+     "type": "official",
+     "url": "https://www.mediaoffice.abudhabi/en/arts-culture/under-the-patronage-of-hamdan-bin-zayed-liwa-international-festival-2027-liwa-2027-to-take-place-in-al-dhafra-region/"
+    },
+    {
+     "title": "Liwa International Festival",
+     "publisher": "Experience Abu Dhabi (DCT Abu Dhabi)",
+     "type": "official",
+     "url": "https://visitabudhabi.ae/en/campaign/liwa-international-festival-2026"
+    }
+   ],
+   "verified": "2026-12-10",
+   "planner": null
+  },
+  {
+   "id": "ev-freestyle-display",
+   "type": "event",
+   "category": "festival-sport",
+   "name": {
+    "en": "Freestyle Display",
+    "ar": "عرض الفري ستايل"
+   },
+   "description": {
+    "en": "Liwa Sports Club competition at Liwa International Festival 2027. Exact session times are not published yet.",
+    "ar": "منافسة ينظمها نادي ليوا الرياضي ضمن مهرجان ليوا الدولي 2027. لم تُعلن مواعيد الجولات بالتحديد بعد."
+   },
+   "area": {
+    "en": "Tal Moreeb, Liwa",
+    "ar": "تل مرعب، ليوا"
+   },
+   "location": {
+    "lat": null,
+    "lng": null,
+    "maps_url": null
+   },
+   "interests": [
+    "fest",
+    "dune",
+    "photo"
+   ],
+   "ages": {
+    "kids": null,
+    "teens": null,
+    "adults": null,
+    "seniors": null
+   },
+   "price": null,
+   "hours": null,
+   "dates": [
+    {
+     "start": "2026-12-11",
+     "end": "2026-12-12"
+    },
+    {
+     "start": "2026-12-21",
+     "end": "2026-12-22"
+    }
+   ],
+   "months": [
+    12
+   ],
+   "booking_url": null,
+   "phone": null,
+   "local_business": false,
+   "partner": false,
+   "status": "verified",
+   "notes": null,
+   "sources": [
+    {
+     "title": "Liwa International Festival 2027 to take place in Al Dhafra Region",
+     "publisher": "Abu Dhabi Media Office",
+     "type": "official",
+     "url": "https://www.mediaoffice.abudhabi/en/arts-culture/under-the-patronage-of-hamdan-bin-zayed-liwa-international-festival-2027-liwa-2027-to-take-place-in-al-dhafra-region/"
+    },
+    {
+     "title": "Abu Dhabi's Liwa festival returns on December 11; official app to be launched",
+     "publisher": "Khaleej Times",
+     "type": "news",
+     "url": "https://www.khaleejtimes.com/travel/uae-attractions/abu-dhabi-liwa-international-festival-2026-start-official-app"
+    }
+   ],
+   "verified": "2026-12-10",
+   "planner": {
+    "slot": "sunset",
+    "zone": "moreeb",
+    "effort": 2,
+    "groups": [
+     "family",
+     "friends"
+    ],
+    "duration_min": 120
+   }
+  },
+  {
+   "id": "ev-motorbike-drag",
+   "type": "event",
+   "category": "festival-sport",
+   "name": {
+    "en": "Motorbike Drag Race",
+    "ar": "سباق تسارع الدراجات النارية"
+   },
+   "description": {
+    "en": "Liwa Sports Club competition at Liwa International Festival 2027. Exact session times are not published yet.",
+    "ar": "منافسة ينظمها نادي ليوا الرياضي ضمن مهرجان ليوا الدولي 2027. لم تُعلن مواعيد الجولات بالتحديد بعد."
+   },
+   "area": {
+    "en": "Tal Moreeb, Liwa",
+    "ar": "تل مرعب، ليوا"
+   },
+   "location": {
+    "lat": null,
+    "lng": null,
+    "maps_url": null
+   },
+   "interests": [
+    "fest",
+    "dune",
+    "photo"
+   ],
+   "ages": {
+    "kids": null,
+    "teens": null,
+    "adults": null,
+    "seniors": null
+   },
+   "price": null,
+   "hours": null,
+   "dates": [
+    {
+     "start": "2026-12-13",
+     "end": "2026-12-13"
+    }
+   ],
+   "months": [
+    12
+   ],
+   "booking_url": null,
+   "phone": null,
+   "local_business": false,
+   "partner": false,
+   "status": "verified",
+   "notes": null,
+   "sources": [
+    {
+     "title": "Liwa International Festival 2027 to take place in Al Dhafra Region",
+     "publisher": "Abu Dhabi Media Office",
+     "type": "official",
+     "url": "https://www.mediaoffice.abudhabi/en/arts-culture/under-the-patronage-of-hamdan-bin-zayed-liwa-international-festival-2027-liwa-2027-to-take-place-in-al-dhafra-region/"
+    },
+    {
+     "title": "Abu Dhabi's Liwa festival returns on December 11; official app to be launched",
+     "publisher": "Khaleej Times",
+     "type": "news",
+     "url": "https://www.khaleejtimes.com/travel/uae-attractions/abu-dhabi-liwa-international-festival-2026-start-official-app"
+    }
+   ],
+   "verified": "2026-12-10",
+   "planner": {
+    "slot": "sunset",
+    "zone": "moreeb",
+    "effort": 2,
+    "groups": [
+     "family",
+     "friends"
+    ],
+    "duration_min": 120
+   }
+  },
+  {
+   "id": "ev-falcon-race",
+   "type": "event",
+   "category": "festival-sport",
+   "name": {
+    "en": "Falcon Race",
+    "ar": "سباق الصقور"
+   },
+   "description": {
+    "en": "Liwa Sports Club competition at Liwa International Festival 2027. Exact session times are not published yet.",
+    "ar": "منافسة ينظمها نادي ليوا الرياضي ضمن مهرجان ليوا الدولي 2027. لم تُعلن مواعيد الجولات بالتحديد بعد."
+   },
+   "area": {
+    "en": "Tal Moreeb, Liwa",
+    "ar": "تل مرعب، ليوا"
+   },
+   "location": {
+    "lat": null,
+    "lng": null,
+    "maps_url": null
+   },
+   "interests": [
+    "fest",
+    "her",
+    "photo"
+   ],
+   "ages": {
+    "kids": null,
+    "teens": null,
+    "adults": null,
+    "seniors": null
+   },
+   "price": null,
+   "hours": null,
+   "dates": [
+    {
+     "start": "2026-12-14",
+     "end": "2026-12-16"
+    }
+   ],
+   "months": [
+    12
+   ],
+   "booking_url": null,
+   "phone": null,
+   "local_business": false,
+   "partner": false,
+   "status": "verified",
+   "notes": null,
+   "sources": [
+    {
+     "title": "Liwa International Festival 2027 to take place in Al Dhafra Region",
+     "publisher": "Abu Dhabi Media Office",
+     "type": "official",
+     "url": "https://www.mediaoffice.abudhabi/en/arts-culture/under-the-patronage-of-hamdan-bin-zayed-liwa-international-festival-2027-liwa-2027-to-take-place-in-al-dhafra-region/"
+    },
+    {
+     "title": "Abu Dhabi's Liwa festival returns on December 11; official app to be launched",
+     "publisher": "Khaleej Times",
+     "type": "news",
+     "url": "https://www.khaleejtimes.com/travel/uae-attractions/abu-dhabi-liwa-international-festival-2026-start-official-app"
+    }
+   ],
+   "verified": "2026-12-10",
+   "planner": {
+    "slot": "sunset",
+    "zone": "moreeb",
+    "effort": 2,
+    "groups": [
+     "family",
+     "couple",
+     "friends",
+     "solo"
+    ],
+    "duration_min": 120
+   }
+  },
+  {
+   "id": "ev-sand-freestyle",
+   "type": "event",
+   "category": "festival-sport",
+   "name": {
+    "en": "Sand Freestyle Display",
+    "ar": "عرض الفري ستايل على الرمال"
+   },
+   "description": {
+    "en": "Liwa Sports Club competition at Liwa International Festival 2027. Exact session times are not published yet.",
+    "ar": "منافسة ينظمها نادي ليوا الرياضي ضمن مهرجان ليوا الدولي 2027. لم تُعلن مواعيد الجولات بالتحديد بعد."
+   },
+   "area": {
+    "en": "Tal Moreeb, Liwa",
+    "ar": "تل مرعب، ليوا"
+   },
+   "location": {
+    "lat": null,
+    "lng": null,
+    "maps_url": null
+   },
+   "interests": [
+    "fest",
+    "dune",
+    "photo"
+   ],
+   "ages": {
+    "kids": null,
+    "teens": null,
+    "adults": null,
+    "seniors": null
+   },
+   "price": null,
+   "hours": null,
+   "dates": [
+    {
+     "start": "2026-12-18",
+     "end": "2026-12-19"
+    },
+    {
+     "start": "2026-12-27",
+     "end": "2026-12-28"
+    }
+   ],
+   "months": [
+    12
+   ],
+   "booking_url": null,
+   "phone": null,
+   "local_business": false,
+   "partner": false,
+   "status": "verified",
+   "notes": null,
+   "sources": [
+    {
+     "title": "Liwa International Festival 2027 to take place in Al Dhafra Region",
+     "publisher": "Abu Dhabi Media Office",
+     "type": "official",
+     "url": "https://www.mediaoffice.abudhabi/en/arts-culture/under-the-patronage-of-hamdan-bin-zayed-liwa-international-festival-2027-liwa-2027-to-take-place-in-al-dhafra-region/"
+    },
+    {
+     "title": "Abu Dhabi's Liwa festival returns on December 11; official app to be launched",
+     "publisher": "Khaleej Times",
+     "type": "news",
+     "url": "https://www.khaleejtimes.com/travel/uae-attractions/abu-dhabi-liwa-international-festival-2026-start-official-app"
+    }
+   ],
+   "verified": "2026-12-10",
+   "planner": {
+    "slot": "sunset",
+    "zone": "moreeb",
+    "effort": 2,
+    "groups": [
+     "family",
+     "friends"
+    ],
+    "duration_min": 120
+   }
+  },
+  {
+   "id": "ev-utv-track",
+   "type": "event",
+   "category": "festival-sport",
+   "name": {
+    "en": "Liwa UTV Track",
+    "ar": "مضمار ليوا للمركبات الرملية (UTV)"
+   },
+   "description": {
+    "en": "Liwa Sports Club competition at Liwa International Festival 2027. Exact session times are not published yet.",
+    "ar": "منافسة ينظمها نادي ليوا الرياضي ضمن مهرجان ليوا الدولي 2027. لم تُعلن مواعيد الجولات بالتحديد بعد."
+   },
+   "area": {
+    "en": "Tal Moreeb, Liwa",
+    "ar": "تل مرعب، ليوا"
+   },
+   "location": {
+    "lat": null,
+    "lng": null,
+    "maps_url": null
+   },
+   "interests": [
+    "fest",
+    "dune",
+    "photo"
+   ],
+   "ages": {
+    "kids": null,
+    "teens": null,
+    "adults": null,
+    "seniors": null
+   },
+   "price": null,
+   "hours": null,
+   "dates": [
+    {
+     "start": "2026-12-20",
+     "end": "2026-12-20"
+    }
+   ],
+   "months": [
+    12
+   ],
+   "booking_url": null,
+   "phone": null,
+   "local_business": false,
+   "partner": false,
+   "status": "verified",
+   "notes": null,
+   "sources": [
+    {
+     "title": "Liwa International Festival 2027 to take place in Al Dhafra Region",
+     "publisher": "Abu Dhabi Media Office",
+     "type": "official",
+     "url": "https://www.mediaoffice.abudhabi/en/arts-culture/under-the-patronage-of-hamdan-bin-zayed-liwa-international-festival-2027-liwa-2027-to-take-place-in-al-dhafra-region/"
+    },
+    {
+     "title": "Abu Dhabi's Liwa festival returns on December 11; official app to be launched",
+     "publisher": "Khaleej Times",
+     "type": "news",
+     "url": "https://www.khaleejtimes.com/travel/uae-attractions/abu-dhabi-liwa-international-festival-2026-start-official-app"
+    }
+   ],
+   "verified": "2026-12-10",
+   "planner": {
+    "slot": "sunset",
+    "zone": "moreeb",
+    "effort": 2,
+    "groups": [
+     "family",
+     "friends"
+    ],
+    "duration_min": 120
+   }
+  },
+  {
+   "id": "ev-pigeon-race",
+   "type": "event",
+   "category": "festival-sport",
+   "name": {
+    "en": "Traditional Pigeon Race",
+    "ar": "سباق الحمام التقليدي"
+   },
+   "description": {
+    "en": "Liwa Sports Club competition at Liwa International Festival 2027. Exact session times are not published yet.",
+    "ar": "منافسة ينظمها نادي ليوا الرياضي ضمن مهرجان ليوا الدولي 2027. لم تُعلن مواعيد الجولات بالتحديد بعد."
+   },
+   "area": {
+    "en": "Tal Moreeb, Liwa",
+    "ar": "تل مرعب، ليوا"
+   },
+   "location": {
+    "lat": null,
+    "lng": null,
+    "maps_url": null
+   },
+   "interests": [
+    "fest",
+    "her",
+    "photo"
+   ],
+   "ages": {
+    "kids": null,
+    "teens": null,
+    "adults": null,
+    "seniors": null
+   },
+   "price": null,
+   "hours": null,
+   "dates": [
+    {
+     "start": "2026-12-22",
+     "end": "2026-12-23"
+    }
+   ],
+   "months": [
+    12
+   ],
+   "booking_url": null,
+   "phone": null,
+   "local_business": false,
+   "partner": false,
+   "status": "verified",
+   "notes": null,
+   "sources": [
+    {
+     "title": "Liwa International Festival 2027 to take place in Al Dhafra Region",
+     "publisher": "Abu Dhabi Media Office",
+     "type": "official",
+     "url": "https://www.mediaoffice.abudhabi/en/arts-culture/under-the-patronage-of-hamdan-bin-zayed-liwa-international-festival-2027-liwa-2027-to-take-place-in-al-dhafra-region/"
+    },
+    {
+     "title": "Abu Dhabi's Liwa festival returns on December 11; official app to be launched",
+     "publisher": "Khaleej Times",
+     "type": "news",
+     "url": "https://www.khaleejtimes.com/travel/uae-attractions/abu-dhabi-liwa-international-festival-2026-start-official-app"
+    }
+   ],
+   "verified": "2026-12-10",
+   "planner": {
+    "slot": "sunset",
+    "zone": "moreeb",
+    "effort": 2,
+    "groups": [
+     "family",
+     "couple",
+     "friends",
+     "solo"
+    ],
+    "duration_min": 120
+   }
+  },
+  {
+   "id": "ev-burnout",
+   "type": "event",
+   "category": "festival-sport",
+   "name": {
+    "en": "Liwa Burnout Challenge",
+    "ar": "تحدي ليوا للتفحيط"
+   },
+   "description": {
+    "en": "Liwa Sports Club competition at Liwa International Festival 2027. Exact session times are not published yet.",
+    "ar": "منافسة ينظمها نادي ليوا الرياضي ضمن مهرجان ليوا الدولي 2027. لم تُعلن مواعيد الجولات بالتحديد بعد."
+   },
+   "area": {
+    "en": "Tal Moreeb, Liwa",
+    "ar": "تل مرعب، ليوا"
+   },
+   "location": {
+    "lat": null,
+    "lng": null,
+    "maps_url": null
+   },
+   "interests": [
+    "fest",
+    "dune",
+    "photo"
+   ],
+   "ages": {
+    "kids": null,
+    "teens": null,
+    "adults": null,
+    "seniors": null
+   },
+   "price": null,
+   "hours": null,
+   "dates": [
+    {
+     "start": "2026-12-24",
+     "end": "2026-12-24"
+    }
+   ],
+   "months": [
+    12
+   ],
+   "booking_url": null,
+   "phone": null,
+   "local_business": false,
+   "partner": false,
+   "status": "verified",
+   "notes": null,
+   "sources": [
+    {
+     "title": "Liwa International Festival 2027 to take place in Al Dhafra Region",
+     "publisher": "Abu Dhabi Media Office",
+     "type": "official",
+     "url": "https://www.mediaoffice.abudhabi/en/arts-culture/under-the-patronage-of-hamdan-bin-zayed-liwa-international-festival-2027-liwa-2027-to-take-place-in-al-dhafra-region/"
+    },
+    {
+     "title": "Abu Dhabi's Liwa festival returns on December 11; official app to be launched",
+     "publisher": "Khaleej Times",
+     "type": "news",
+     "url": "https://www.khaleejtimes.com/travel/uae-attractions/abu-dhabi-liwa-international-festival-2026-start-official-app"
+    }
+   ],
+   "verified": "2026-12-10",
+   "planner": {
+    "slot": "sunset",
+    "zone": "moreeb",
+    "effort": 2,
+    "groups": [
+     "family",
+     "friends"
+    ],
+    "duration_min": 120
+   }
+  },
+  {
+   "id": "ev-drift",
+   "type": "event",
+   "category": "festival-sport",
+   "name": {
+    "en": "Liwa Drift",
+    "ar": "ليوا دريفت"
+   },
+   "description": {
+    "en": "Liwa Sports Club competition at Liwa International Festival 2027. Exact session times are not published yet.",
+    "ar": "منافسة ينظمها نادي ليوا الرياضي ضمن مهرجان ليوا الدولي 2027. لم تُعلن مواعيد الجولات بالتحديد بعد."
+   },
+   "area": {
+    "en": "Tal Moreeb, Liwa",
+    "ar": "تل مرعب، ليوا"
+   },
+   "location": {
+    "lat": null,
+    "lng": null,
+    "maps_url": null
+   },
+   "interests": [
+    "fest",
+    "dune",
+    "photo"
+   ],
+   "ages": {
+    "kids": null,
+    "teens": null,
+    "adults": null,
+    "seniors": null
+   },
+   "price": null,
+   "hours": null,
+   "dates": [
+    {
+     "start": "2026-12-25",
+     "end": "2026-12-26"
+    }
+   ],
+   "months": [
+    12
+   ],
+   "booking_url": null,
+   "phone": null,
+   "local_business": false,
+   "partner": false,
+   "status": "verified",
+   "notes": null,
+   "sources": [
+    {
+     "title": "Liwa International Festival 2027 to take place in Al Dhafra Region",
+     "publisher": "Abu Dhabi Media Office",
+     "type": "official",
+     "url": "https://www.mediaoffice.abudhabi/en/arts-culture/under-the-patronage-of-hamdan-bin-zayed-liwa-international-festival-2027-liwa-2027-to-take-place-in-al-dhafra-region/"
+    },
+    {
+     "title": "Abu Dhabi's Liwa festival returns on December 11; official app to be launched",
+     "publisher": "Khaleej Times",
+     "type": "news",
+     "url": "https://www.khaleejtimes.com/travel/uae-attractions/abu-dhabi-liwa-international-festival-2026-start-official-app"
+    }
+   ],
+   "verified": "2026-12-10",
+   "planner": {
+    "slot": "sunset",
+    "zone": "moreeb",
+    "effort": 2,
+    "groups": [
+     "family",
+     "friends"
+    ],
+    "duration_min": 120
+   }
+  },
+  {
+   "id": "ev-moreeb-championship",
+   "type": "event",
+   "category": "festival-sport",
+   "name": {
+    "en": "Tal Moreeb Car Championship – finale",
+    "ar": "بطولة تل مرعب للسيارات – الختام"
+   },
+   "description": {
+    "en": "Liwa Sports Club competition at Liwa International Festival 2027. Exact session times are not published yet.",
+    "ar": "منافسة ينظمها نادي ليوا الرياضي ضمن مهرجان ليوا الدولي 2027. لم تُعلن مواعيد الجولات بالتحديد بعد."
+   },
+   "area": {
+    "en": "Tal Moreeb, Liwa",
+    "ar": "تل مرعب، ليوا"
+   },
+   "location": {
+    "lat": null,
+    "lng": null,
+    "maps_url": null
+   },
+   "interests": [
+    "fest",
+    "dune",
+    "photo"
+   ],
+   "ages": {
+    "kids": null,
+    "teens": null,
+    "adults": null,
+    "seniors": null
+   },
+   "price": null,
+   "hours": null,
+   "dates": [
+    {
+     "start": "2026-12-30",
+     "end": "2027-01-02"
+    }
+   ],
+   "months": [
+    12,
+    1
+   ],
+   "booking_url": null,
+   "phone": null,
+   "local_business": false,
+   "partner": false,
+   "status": "verified",
+   "notes": null,
+   "sources": [
+    {
+     "title": "Liwa International Festival 2027 to take place in Al Dhafra Region",
+     "publisher": "Abu Dhabi Media Office",
+     "type": "official",
+     "url": "https://www.mediaoffice.abudhabi/en/arts-culture/under-the-patronage-of-hamdan-bin-zayed-liwa-international-festival-2027-liwa-2027-to-take-place-in-al-dhafra-region/"
+    },
+    {
+     "title": "Abu Dhabi's Liwa festival returns on December 11; official app to be launched",
+     "publisher": "Khaleej Times",
+     "type": "news",
+     "url": "https://www.khaleejtimes.com/travel/uae-attractions/abu-dhabi-liwa-international-festival-2026-start-official-app"
+    }
+   ],
+   "verified": "2026-12-10",
+   "planner": {
+    "slot": "sunset",
+    "zone": "moreeb",
+    "effort": 2,
+    "groups": [
+     "family",
+     "friends"
+    ],
+    "duration_min": 120
+   }
+  },
+  {
+   "id": "ev-sign-climb",
+   "type": "event",
+   "category": "festival-participation",
+   "name": {
+    "en": "Liwa Sign Climb Challenge",
+    "ar": "تحدي تسلق لافتة ليوا"
+   },
+   "description": {
+    "en": "Sport and fitness activity open for visitor participation at Liwa 2027. Registration details not confirmed here.",
+    "ar": "نشاط رياضي مفتوح لمشاركة الزوار ضمن ليوا 2027. لم نتحقق بعد من تفاصيل التسجيل."
+   },
+   "area": {
+    "en": "Tal Moreeb, Liwa",
+    "ar": "تل مرعب، ليوا"
+   },
+   "location": {
+    "lat": null,
+    "lng": null,
+    "maps_url": null
+   },
+   "interests": [
+    "fest"
+   ],
+   "ages": {
+    "kids": null,
+    "teens": null,
+    "adults": null,
+    "seniors": null
+   },
+   "price": null,
+   "hours": null,
+   "dates": [
+    {
+     "start": "2026-12-19",
+     "end": "2026-12-19"
+    }
+   ],
+   "months": [
+    12
+   ],
+   "booking_url": null,
+   "phone": null,
+   "local_business": false,
+   "partner": false,
+   "status": "verified",
+   "notes": null,
+   "sources": [
+    {
+     "title": "Liwa International Festival 2027 to take place in Al Dhafra Region",
+     "publisher": "Abu Dhabi Media Office",
+     "type": "official",
+     "url": "https://www.mediaoffice.abudhabi/en/arts-culture/under-the-patronage-of-hamdan-bin-zayed-liwa-international-festival-2027-liwa-2027-to-take-place-in-al-dhafra-region/"
+    }
+   ],
+   "verified": "2026-12-10",
+   "planner": null
+  },
+  {
+   "id": "ev-cycling",
+   "type": "event",
+   "category": "festival-participation",
+   "name": {
+    "en": "Cycling race",
+    "ar": "سباق الدراجات الهوائية"
+   },
+   "description": {
+    "en": "Sport and fitness activity open for visitor participation at Liwa 2027. Registration details not confirmed here.",
+    "ar": "نشاط رياضي مفتوح لمشاركة الزوار ضمن ليوا 2027. لم نتحقق بعد من تفاصيل التسجيل."
+   },
+   "area": {
+    "en": "Tal Moreeb, Liwa",
+    "ar": "تل مرعب، ليوا"
+   },
+   "location": {
+    "lat": null,
+    "lng": null,
+    "maps_url": null
+   },
+   "interests": [
+    "fest"
+   ],
+   "ages": {
+    "kids": null,
+    "teens": null,
+    "adults": null,
+    "seniors": null
+   },
+   "price": null,
+   "hours": null,
+   "dates": [
+    {
+     "start": "2026-12-21",
+     "end": "2026-12-21"
+    }
+   ],
+   "months": [
+    12
+   ],
+   "booking_url": null,
+   "phone": null,
+   "local_business": false,
+   "partner": false,
+   "status": "verified",
+   "notes": null,
+   "sources": [
+    {
+     "title": "Liwa International Festival 2027 to take place in Al Dhafra Region",
+     "publisher": "Abu Dhabi Media Office",
+     "type": "official",
+     "url": "https://www.mediaoffice.abudhabi/en/arts-culture/under-the-patronage-of-hamdan-bin-zayed-liwa-international-festival-2027-liwa-2027-to-take-place-in-al-dhafra-region/"
+    }
+   ],
+   "verified": "2026-12-10",
+   "planner": null
+  },
+  {
+   "id": "ev-community-run",
+   "type": "event",
+   "category": "festival-participation",
+   "name": {
+    "en": "Liwa Festival Community Run",
+    "ar": "الجري المجتمعي لمهرجان ليوا"
+   },
+   "description": {
+    "en": "Sport and fitness activity open for visitor participation at Liwa 2027. Registration details not confirmed here.",
+    "ar": "نشاط رياضي مفتوح لمشاركة الزوار ضمن ليوا 2027. لم نتحقق بعد من تفاصيل التسجيل."
+   },
+   "area": {
+    "en": "Tal Moreeb, Liwa",
+    "ar": "تل مرعب، ليوا"
+   },
+   "location": {
+    "lat": null,
+    "lng": null,
+    "maps_url": null
+   },
+   "interests": [
+    "fest"
+   ],
+   "ages": {
+    "kids": null,
+    "teens": null,
+    "adults": null,
+    "seniors": null
+   },
+   "price": null,
+   "hours": null,
+   "dates": [
+    {
+     "start": "2026-12-23",
+     "end": "2026-12-23"
+    }
+   ],
+   "months": [
+    12
+   ],
+   "booking_url": null,
+   "phone": null,
+   "local_business": false,
+   "partner": false,
+   "status": "verified",
+   "notes": null,
+   "sources": [
+    {
+     "title": "Liwa International Festival 2027 to take place in Al Dhafra Region",
+     "publisher": "Abu Dhabi Media Office",
+     "type": "official",
+     "url": "https://www.mediaoffice.abudhabi/en/arts-culture/under-the-patronage-of-hamdan-bin-zayed-liwa-international-festival-2027-liwa-2027-to-take-place-in-al-dhafra-region/"
+    }
+   ],
+   "verified": "2026-12-10",
+   "planner": null
+  },
+  {
+   "id": "ev-padel",
+   "type": "event",
+   "category": "festival-participation",
+   "name": {
+    "en": "Padel tournament",
+    "ar": "بطولة البادل"
+   },
+   "description": {
+    "en": "Sport and fitness activity open for visitor participation at Liwa 2027. Registration details not confirmed here.",
+    "ar": "نشاط رياضي مفتوح لمشاركة الزوار ضمن ليوا 2027. لم نتحقق بعد من تفاصيل التسجيل."
+   },
+   "area": {
+    "en": "Tal Moreeb, Liwa",
+    "ar": "تل مرعب، ليوا"
+   },
+   "location": {
+    "lat": null,
+    "lng": null,
+    "maps_url": null
+   },
+   "interests": [
+    "fest"
+   ],
+   "ages": {
+    "kids": null,
+    "teens": null,
+    "adults": null,
+    "seniors": null
+   },
+   "price": null,
+   "hours": null,
+   "dates": [
+    {
+     "start": "2026-12-24",
+     "end": "2026-12-25"
+    }
+   ],
+   "months": [
+    12
+   ],
+   "booking_url": null,
+   "phone": null,
+   "local_business": false,
+   "partner": false,
+   "status": "verified",
+   "notes": null,
+   "sources": [
+    {
+     "title": "Liwa International Festival 2027 to take place in Al Dhafra Region",
+     "publisher": "Abu Dhabi Media Office",
+     "type": "official",
+     "url": "https://www.mediaoffice.abudhabi/en/arts-culture/under-the-patronage-of-hamdan-bin-zayed-liwa-international-festival-2027-liwa-2027-to-take-place-in-al-dhafra-region/"
+    }
+   ],
+   "verified": "2026-12-10",
+   "planner": null
+  },
+  {
+   "id": "ev-fitness-tour",
+   "type": "event",
+   "category": "festival-participation",
+   "name": {
+    "en": "Fitness tour",
+    "ar": "جولة اللياقة البدنية"
+   },
+   "description": {
+    "en": "Sport and fitness activity open for visitor participation at Liwa 2027. Registration details not confirmed here.",
+    "ar": "نشاط رياضي مفتوح لمشاركة الزوار ضمن ليوا 2027. لم نتحقق بعد من تفاصيل التسجيل."
+   },
+   "area": {
+    "en": "Tal Moreeb, Liwa",
+    "ar": "تل مرعب، ليوا"
+   },
+   "location": {
+    "lat": null,
+    "lng": null,
+    "maps_url": null
+   },
+   "interests": [
+    "fest"
+   ],
+   "ages": {
+    "kids": null,
+    "teens": null,
+    "adults": null,
+    "seniors": null
+   },
+   "price": null,
+   "hours": null,
+   "dates": [
+    {
+     "start": "2026-12-29",
+     "end": "2026-12-29"
+    }
+   ],
+   "months": [
+    12
+   ],
+   "booking_url": null,
+   "phone": null,
+   "local_business": false,
+   "partner": false,
+   "status": "verified",
+   "notes": null,
+   "sources": [
+    {
+     "title": "Liwa International Festival 2027 to take place in Al Dhafra Region",
+     "publisher": "Abu Dhabi Media Office",
+     "type": "official",
+     "url": "https://www.mediaoffice.abudhabi/en/arts-culture/under-the-patronage-of-hamdan-bin-zayed-liwa-international-festival-2027-liwa-2027-to-take-place-in-al-dhafra-region/"
+    }
+   ],
+   "verified": "2026-12-10",
+   "planner": null
+  },
+  {
+   "id": "ev-nitro-circus",
+   "type": "event",
+   "category": "festival-show",
+   "name": {
+    "en": "Nitro Circus 2.0 at Liwa",
+    "ar": "نيترو سيركس 2.0 في ليوا"
+   },
+   "description": {
+    "en": "International action-sports show (FMX, BMX, pyrotechnics) at Liwa Village. Tickets are sold separately from Liwa Village entry. Optional early-entry upgrade +AED 50 (merchandise priority, track walk, athlete meet-and-greet).",
+    "ar": "عرض عالمي للرياضات الاستعراضية (موتوكروس ودراجات BMX وألعاب نارية) في قرية ليوا. تذاكره منفصلة عن تذكرة دخول القرية. ترقية الدخول المبكر اختيارية بـ50 درهماً إضافية (أولوية شراء المنتجات، وجولة في المضمار، ولقاء الأبطال)."
+   },
+   "area": {
+    "en": "Tal Moreeb, Liwa",
+    "ar": "تل مرعب، ليوا"
+   },
+   "location": {
+    "lat": null,
+    "lng": null,
+    "maps_url": null
+   },
+   "interests": [
+    "fest",
+    "photo"
+   ],
+   "ages": {
+    "kids": null,
+    "teens": null,
+    "adults": null,
+    "seniors": null
+   },
+   "price": {
+    "min": 75,
+    "max": null,
+    "currency": "AED",
+    "unit": "person",
+    "note": "From AED 75 (official site and Platinumlist). Separate from village entry."
+   },
+   "hours": null,
+   "dates": [
+    {
+     "start": "2026-12-19",
+     "end": "2026-12-20"
+    }
+   ],
+   "months": [
+    12
+   ],
+   "booking_url": "https://abu-dhabi.platinumlist.net/event-tickets/108851/nitro-circus-at-liwa-abu-dhabi",
+   "phone": null,
+   "local_business": false,
+   "partner": false,
+   "status": "verified",
+   "notes": null,
+   "sources": [
+    {
+     "title": "Liwa Village – official website",
+     "publisher": "Liwa Village (official)",
+     "type": "official",
+     "url": "https://liwavillage.ae/ar/"
+    },
+    {
+     "title": "Nitro Circus 2.0 at Liwa",
+     "publisher": "Platinumlist (official ticket seller)",
+     "type": "commercial",
+     "url": "https://abu-dhabi.platinumlist.net/event-tickets/108851/nitro-circus-at-liwa-abu-dhabi"
+    },
+    {
+     "title": "Liwa International Festival 2027 to take place in Al Dhafra Region",
+     "publisher": "WAM",
+     "type": "official",
+     "url": "https://www.wam.ae/en/article/c2szuiq-liwa-international-festival-2027-take-place-dhafra"
+    }
+   ],
+   "verified": "2026-12-12",
+   "planner": {
+    "slot": "dinner",
+    "zone": "moreeb",
+    "effort": 1,
+    "groups": [
+     "family",
+     "friends",
+     "couple"
+    ],
+    "duration_min": 120
+   }
+  },
+  {
+   "id": "ev-nitro-crossover",
+   "type": "event",
+   "category": "festival-show",
+   "name": {
+    "en": "Nitro Circus Crossover at Liwa",
+    "ar": "نيترو سيركس كروس أوفر في ليوا"
+   },
+   "description": {
+    "en": "Second Nitro Circus weekend at Liwa Village. Tickets sold separately from village entry.",
+    "ar": "عطلة نهاية الأسبوع الثانية لعروض نيترو سيركس في قرية ليوا. التذاكر منفصلة عن دخول القرية."
+   },
+   "area": {
+    "en": "Tal Moreeb, Liwa",
+    "ar": "تل مرعب، ليوا"
+   },
+   "location": {
+    "lat": null,
+    "lng": null,
+    "maps_url": null
+   },
+   "interests": [
+    "fest",
+    "photo"
+   ],
+   "ages": {
+    "kids": null,
+    "teens": null,
+    "adults": null,
+    "seniors": null
+   },
+   "price": {
+    "min": 75,
+    "max": null,
+    "currency": "AED",
+    "unit": "person",
+    "note": "From AED 75."
+   },
+   "hours": null,
+   "dates": [
+    {
+     "start": "2026-12-26",
+     "end": "2026-12-27"
+    }
+   ],
+   "months": [
+    12
+   ],
+   "booking_url": "https://abu-dhabi.platinumlist.net/event-tickets/110261/nitro-circus-crossover-at-liwa-abu-dhabi",
+   "phone": null,
+   "local_business": false,
+   "partner": false,
+   "status": "verified",
+   "notes": null,
+   "sources": [
+    {
+     "title": "Liwa Village – official website",
+     "publisher": "Liwa Village (official)",
+     "type": "official",
+     "url": "https://liwavillage.ae/ar/"
+    },
+    {
+     "title": "Nitro Circus Crossover at Liwa",
+     "publisher": "Platinumlist (official ticket seller)",
+     "type": "commercial",
+     "url": "https://abu-dhabi.platinumlist.net/event-tickets/110261/nitro-circus-crossover-at-liwa-abu-dhabi"
+    }
+   ],
+   "verified": "2026-12-12",
+   "planner": {
+    "slot": "dinner",
+    "zone": "moreeb",
+    "effort": 1,
+    "groups": [
+     "family",
+     "friends",
+     "couple"
+    ],
+    "duration_min": 120
+   }
+  },
+  {
+   "id": "ev-match-day-live",
+   "type": "event",
+   "category": "festival-show",
+   "name": {
+    "en": "Match Day Live on Tour (with Etihad Airways)",
+    "ar": "يوم المباراة مباشر – جولة (مع الاتحاد للطيران)"
+   },
+   "description": {
+    "en": "Match-day experience at Liwa Village. Free with a Liwa Village ticket.",
+    "ar": "تجربة يوم المباراة في قرية ليوا، مجاناً مع تذكرة دخول القرية."
+   },
+   "area": {
+    "en": "Tal Moreeb, Liwa",
+    "ar": "تل مرعب، ليوا"
+   },
+   "location": {
+    "lat": null,
+    "lng": null,
+    "maps_url": null
+   },
+   "interests": [
+    "fest"
+   ],
+   "ages": {
+    "kids": null,
+    "teens": null,
+    "adults": null,
+    "seniors": null
+   },
+   "price": {
+    "min": 0,
+    "max": 0,
+    "currency": "AED",
+    "unit": "with village ticket",
+    "note": "Free with a Liwa Village ticket."
+   },
+   "hours": null,
+   "dates": [
+    {
+     "start": "2026-12-12",
+     "end": "2026-12-12"
+    }
+   ],
+   "months": [
+    12
+   ],
+   "booking_url": null,
+   "phone": null,
+   "local_business": false,
+   "partner": false,
+   "status": "verified",
+   "notes": null,
+   "sources": [
+    {
+     "title": "Liwa Village – official website",
+     "publisher": "Liwa Village (official)",
+     "type": "official",
+     "url": "https://liwavillage.ae/ar/"
+    }
+   ],
+   "verified": "2026-12-12",
+   "planner": null
+  },
+  {
+   "id": "ev-nye-liwa",
+   "type": "event",
+   "category": "festival-show",
+   "name": {
+    "en": "New Year's Eve concert: Majid Al Mohandis & Hamad Al Ameri",
+    "ar": "حفل ليلة رأس السنة: ماجد المهندس وحمد العامري"
+   },
+   "description": {
+    "en": "New Year's Eve party at Liwa Village. Gates open 9 PM.",
+    "ar": "حفل ليلة رأس السنة في قرية ليوا. تُفتح الأبواب الساعة 9 مساءً."
+   },
+   "area": {
+    "en": "Tal Moreeb, Liwa",
+    "ar": "تل مرعب، ليوا"
+   },
+   "location": {
+    "lat": null,
+    "lng": null,
+    "maps_url": null
+   },
+   "interests": [
+    "fest"
+   ],
+   "ages": {
+    "kids": null,
+    "teens": null,
+    "adults": null,
+    "seniors": null
+   },
+   "price": {
+    "min": 195,
+    "max": null,
+    "currency": "AED",
+    "unit": "person",
+    "note": "From AED 195."
+   },
+   "hours": {
+    "en": "Gates open 9 PM",
+    "ar": "تُفتح الأبواب 9 مساءً"
+   },
+   "dates": [
+    {
+     "start": "2026-12-31",
+     "end": "2026-12-31"
+    }
+   ],
+   "months": [
+    12
+   ],
+   "booking_url": "https://abu-dhabi.platinumlist.net/event-tickets/110519/the-voice-of-love-majid-al-mohandis-and-the-incredible-hamad-al-ameri",
+   "phone": null,
+   "local_business": false,
+   "partner": false,
+   "status": "verified",
+   "notes": null,
+   "sources": [
+    {
+     "title": "Liwa Village – official website",
+     "publisher": "Liwa Village (official)",
+     "type": "official",
+     "url": "https://liwavillage.ae/ar/"
+    },
+    {
+     "title": "New Year's Eve at Liwa – Majid Al Mohandis & Hamad Al Ameri",
+     "publisher": "Platinumlist (official ticket seller)",
+     "type": "commercial",
+     "url": "https://abu-dhabi.platinumlist.net/event-tickets/110519/the-voice-of-love-majid-al-mohandis-and-the-incredible-hamad-al-ameri"
+    }
+   ],
+   "verified": "2026-12-12",
+   "planner": null
+  },
+  {
+   "id": "ev-liwa-village",
+   "type": "event",
+   "category": "festival-village",
+   "name": {
+    "en": "Liwa Village",
+    "ar": "قرية ليوا"
+   },
+   "description": {
+    "en": "The festival's family hub next to Tal Moreeb: six zones – Shams Liwa (Ferris wheel), Wanasa (young explorers: Slime Splash, Pixel Run, skill games), Meydan (team challenges, turbo karts), Souk (Emirati crafts, live shows, food), Adrenaline (Tagada, Booster, Sling Shot) and the new Tahadi (maze, climbing). About 30 food options and 22 shops. Many rides cost extra. Under-16s must be with an adult; no pets.",
+    "ar": "المركز العائلي للمهرجان بجوار تل مرعب، ويضم ست مناطق: شمس ليوا (العجلة الدوّارة)، ووناسة للمستكشفين الصغار (سلايم سبلاش وبيكسل رن وألعاب المهارة)، والميدان (تحديات جماعية وتوربو كارت)، والسوق (حِرف إماراتية وعروض حيّة ومأكولات)، والأدرينالين (تاغادا وبوستر وسلينج شوت)، ومنطقة التحدي الجديدة (متاهة وتسلّق). نحو 30 خياراً للطعام و22 متجراً. كثير من الألعاب برسوم إضافية، ويجب أن يرافق من هم دون 16 عاماً شخصٌ بالغ، ولا يُسمح بالحيوانات الأليفة."
+   },
+   "area": {
+    "en": "Tal Moreeb, Liwa",
+    "ar": "تل مرعب، ليوا"
+   },
+   "location": {
+    "lat": 22.9726516,
+    "lng": 53.7679233,
+    "maps_url": "https://maps.app.goo.gl/GQBog5iTeMmdajra6"
+   },
+   "interests": [
+    "fest",
+    "food",
+    "craft",
+    "her"
+   ],
+   "ages": {
+    "kids": true,
+    "teens": true,
+    "adults": true,
+    "seniors": true
+   },
+   "price": {
+    "min": 25,
+    "max": 25,
+    "currency": "AED",
+    "unit": "adult",
+    "note": "Adult AED 25; child 4–10 AED 10; seniors 60+ AED 10; 0–3 free; family (2 adults + 2 children) AED 65; early bird AED 20; People of Determination free. Many rides extra (prices not published)."
+   },
+   "hours": {
+    "en": "Sun–Thu 4 PM – 12 AM; Fri–Sat 4 PM – 2 AM",
+    "ar": "الأحد–الخميس 4 مساءً – 12 منتصف الليل؛ الجمعة–السبت 4 مساءً – 2 فجراً"
+   },
+   "dates": [
+    {
+     "start": "2026-12-11",
+     "end": "2027-01-02"
+    }
+   ],
+   "months": [
+    12,
+    1
+   ],
+   "booking_url": "https://abu-dhabi.platinumlist.net/ar/event-tickets/liwavillage",
+   "phone": null,
+   "local_business": false,
+   "partner": false,
+   "status": "verified",
+   "notes": "Official map: https://maps.app.goo.gl/GQBog5iTeMmdajra6",
+   "sources": [
+    {
+     "title": "Liwa Village – Visit us & FAQ",
+     "publisher": "Liwa Village (official)",
+     "type": "official",
+     "url": "https://liwavillage.ae/ar/visit-us/"
+    },
+    {
+     "title": "Liwa Village – Zones",
+     "publisher": "Liwa Village (official)",
+     "type": "official",
+     "url": "https://liwavillage.ae/ar/village/"
+    },
+    {
+     "title": "Liwa Village tickets",
+     "publisher": "Platinumlist (official ticket seller)",
+     "type": "commercial",
+     "url": "https://abu-dhabi.platinumlist.net/ar/event-tickets/liwavillage"
+    }
+   ],
+   "verified": "2026-12-12",
+   "planner": {
+    "slot": "dinner",
+    "zone": "moreeb",
+    "effort": 1,
+    "groups": [
+     "family",
+     "friends",
+     "couple",
+     "solo"
+    ],
+    "duration_min": 180
+   }
+  },
+  {
+   "id": "ev-al-dhafra-festival-mz",
+   "type": "event",
+   "category": "heritage-event",
+   "name": {
+    "en": "Al Dhafra Festival – Madinat Zayed stage (camel mazayna)",
+    "ar": "مهرجان الظفرة – محطة مدينة زايد (مزاينة الإبل)"
+   },
+   "description": {
+    "en": "20th edition. Madinat Zayed stage 3–10 Dec 2026; cash-prize rounds 12–19 Dec 2026 as part of the concluding Al Dhafra Festival.",
+    "ar": "النسخة العشرون. محطة مدينة زايد من 3 إلى 10 ديسمبر 2026، وأشواط الجوائز النقدية من 12 إلى 19 ديسمبر 2026 ضمن ختام مهرجان الظفرة."
+   },
+   "area": {
+    "en": "Madinat Zayed, Al Dhafra",
+    "ar": "مدينة زايد، الظفرة"
+   },
+   "location": {
+    "lat": null,
+    "lng": null,
+    "maps_url": null
+   },
+   "interests": [
+    "her",
+    "photo"
+   ],
+   "ages": {
+    "kids": null,
+    "teens": null,
+    "adults": null,
+    "seniors": null
+   },
+   "price": null,
+   "hours": null,
+   "dates": [
+    {
+     "start": "2026-12-03",
+     "end": "2026-12-10"
+    },
+    {
+     "start": "2026-12-12",
+     "end": "2026-12-19"
+    }
+   ],
+   "months": [
+    12
+   ],
+   "booking_url": null,
+   "phone": null,
+   "local_business": false,
+   "partner": false,
+   "status": "verified",
+   "notes": "Visitor hours and entry for spectators not confirmed. Competing is for ages 18+ (entrants only).",
+   "sources": [
+    {
+     "title": "20th Al Dhafra Festival to kick off in Suwaihan tomorrow",
+     "publisher": "WAM",
+     "type": "official",
+     "url": "https://www.wam.ae/en/article/17hrxgn-20th-dhafra-festival-kick-off-suwaihan-tomorrow"
+    }
+   ],
+   "verified": "2026-12-10",
+   "planner": null
+  },
+  {
+   "id": "ev-al-dhafra-dates-festival",
+   "type": "event",
+   "category": "heritage-event",
+   "name": {
+    "en": "Al Dhafra Dates Festival (5th edition)",
+    "ar": "مهرجان الظفرة للتمور (النسخة الخامسة)"
+   },
+   "description": {
+    "en": "Date beauty and packaging contests with a daily dates auction from 5 pm. 2026 edition: 16–25 Oct; next edition dates not announced.",
+    "ar": "مسابقات لجمال التمور وتعبئتها ومزاد يومي يبدأ الساعة 5 مساءً. نسخة 2026: من 16 إلى 25 أكتوبر، ولم تُعلن مواعيد النسخة القادمة."
+   },
+   "area": {
+    "en": "Madinat Zayed, Al Dhafra",
+    "ar": "مدينة زايد، الظفرة"
+   },
+   "location": {
+    "lat": null,
+    "lng": null,
+    "maps_url": null
+   },
+   "interests": [
+    "farm",
+    "food",
+    "her"
+   ],
+   "ages": {
+    "kids": null,
+    "teens": null,
+    "adults": null,
+    "seniors": null
+   },
+   "price": null,
+   "hours": null,
+   "dates": [
+    {
+     "start": "2026-10-16",
+     "end": "2026-10-25"
+    }
+   ],
+   "months": [
+    10
+   ],
+   "booking_url": null,
+   "phone": null,
+   "local_business": false,
+   "partner": false,
+   "status": "past_edition",
+   "notes": null,
+   "sources": [
+    {
+     "title": "Al Dhafra Dates Festival to open on Friday with Kuwait as Guest of Honour",
+     "publisher": "WAM",
+     "type": "official",
+     "url": "https://www.wam.ae/en/article/c2r7izp-dhafra-dates-festival-open-friday-with-kuwait"
+    },
+    {
+     "title": "5th Al Dhafra Dates Festival to take place in Al Dhafra Region",
+     "publisher": "Abu Dhabi Media Office",
+     "type": "official",
+     "url": "https://www.mediaoffice.abudhabi/en/arts-culture/under-the-patronage-of-hamdan-bin-zayed-5th-al-dhafra-dates-festival-to-take-place-in-al-dhafra-region/"
+    }
+   ],
+   "verified": "2026-12-10",
+   "planner": null
+  },
+  {
+   "id": "ev-al-dhafra-fort-evenings",
+   "type": "event",
+   "category": "heritage-event",
+   "name": {
+    "en": "Al Dhafra Fort Evenings",
+    "ar": "أمسيات حصن الظفرة"
+   },
+   "description": {
+    "en": "Free cultural evenings at Al Dhafra Fort, 4–10 pm, in the 2025–26 season. The 2026–27 programme is not announced yet.",
+    "ar": "أمسيات ثقافية مجانية في حصن الظفرة من 4 إلى 10 مساءً في موسم 2025–2026. لم يُعلن برنامج موسم 2026–2027 بعد."
+   },
+   "area": {
+    "en": "Al Dhafra Fort, Sayh Al Surra",
+    "ar": "حصن الظفرة، سيح السرّة"
+   },
+   "location": {
+    "lat": null,
+    "lng": null,
+    "maps_url": null
+   },
+   "interests": [
+    "her"
+   ],
+   "ages": {
+    "kids": null,
+    "teens": null,
+    "adults": null,
+    "seniors": null
+   },
+   "price": null,
+   "hours": null,
+   "dates": null,
+   "months": null,
+   "booking_url": null,
+   "phone": null,
+   "local_business": false,
+   "partner": false,
+   "status": "season_not_announced",
+   "notes": null,
+   "sources": [
+    {
+     "title": "Al Dhafra Fort Evenings (2025–26 season)",
+     "publisher": "Abu Dhabi Culture (DCT Abu Dhabi)",
+     "type": "official",
+     "url": "https://abudhabiculture.ae/en/Events/Al-Dhafra-Fort-Evenings"
+    }
+   ],
+   "verified": "2026-12-10",
+   "planner": null
+  }
+ ]
+}

@@ -1,0 +1,209 @@
+{
+ "verified": "2026-12-10",
+ "sources": {
+  "mo27": {
+   "title": "Liwa International Festival 2027 to take place in Al Dhafra Region",
+   "publisher": "Abu Dhabi Media Office",
+   "type": "official",
+   "url": "https://www.mediaoffice.abudhabi/en/arts-culture/under-the-patronage-of-hamdan-bin-zayed-liwa-international-festival-2027-liwa-2027-to-take-place-in-al-dhafra-region/"
+  },
+  "wam27": {
+   "title": "Liwa International Festival 2027 to take place in Al Dhafra Region",
+   "publisher": "WAM",
+   "type": "official",
+   "url": "https://www.wam.ae/en/article/c2szuiq-liwa-international-festival-2027-take-place-dhafra"
+  },
+  "vad_lif": {
+   "title": "Liwa International Festival",
+   "publisher": "Experience Abu Dhabi (DCT Abu Dhabi)",
+   "type": "official",
+   "url": "https://visitabudhabi.ae/en/campaign/liwa-international-festival-2026"
+  },
+  "kt_lif": {
+   "title": "Abu Dhabi's Liwa festival returns on December 11; official app to be launched",
+   "publisher": "Khaleej Times",
+   "type": "news",
+   "url": "https://www.khaleejtimes.com/travel/uae-attractions/abu-dhabi-liwa-international-festival-2026-start-official-app"
+  },
+  "lv_home": {
+   "title": "Liwa Village – official website",
+   "publisher": "Liwa Village (official)",
+   "type": "official",
+   "url": "https://liwavillage.ae/ar/"
+  },
+  "lv_visit": {
+   "title": "Liwa Village – Visit us & FAQ",
+   "publisher": "Liwa Village (official)",
+   "type": "official",
+   "url": "https://liwavillage.ae/ar/visit-us/"
+  },
+  "lv_zones": {
+   "title": "Liwa Village – Zones",
+   "publisher": "Liwa Village (official)",
+   "type": "official",
+   "url": "https://liwavillage.ae/ar/village/"
+  },
+  "pl_lv": {
+   "title": "Liwa Village tickets",
+   "publisher": "Platinumlist (official ticket seller)",
+   "type": "commercial",
+   "url": "https://abu-dhabi.platinumlist.net/ar/event-tickets/liwavillage"
+  },
+  "pl_nitro": {
+   "title": "Nitro Circus 2.0 at Liwa",
+   "publisher": "Platinumlist (official ticket seller)",
+   "type": "commercial",
+   "url": "https://abu-dhabi.platinumlist.net/event-tickets/108851/nitro-circus-at-liwa-abu-dhabi"
+  },
+  "pl_nitro2": {
+   "title": "Nitro Circus Crossover at Liwa",
+   "publisher": "Platinumlist (official ticket seller)",
+   "type": "commercial",
+   "url": "https://abu-dhabi.platinumlist.net/event-tickets/110261/nitro-circus-crossover-at-liwa-abu-dhabi"
+  },
+  "pl_nye": {
+   "title": "New Year's Eve at Liwa – Majid Al Mohandis & Hamad Al Ameri",
+   "publisher": "Platinumlist (official ticket seller)",
+   "type": "commercial",
+   "url": "https://abu-dhabi.platinumlist.net/event-tickets/110519/the-voice-of-love-majid-al-mohandis-and-the-incredible-hamad-al-ameri"
+  },
+  "pl_village": {
+   "title": "Liwa Village: everything you need to know",
+   "publisher": "Platinumlist (ticketing)",
+   "type": "commercial",
+   "url": "https://platinumlist.net/guide/liwa-village-everything-you-need-to-know/"
+  },
+  "vad_moreeb": {
+   "title": "Tel Moreeb",
+   "publisher": "Experience Abu Dhabi (DCT Abu Dhabi)",
+   "type": "official",
+   "url": "https://visitabudhabi.ae/en/things-to-do/nature-and-wildlife/natural-wonders/tel-moreeb"
+  },
+  "adc_fort": {
+   "title": "Al Dhafra Fort",
+   "publisher": "Abu Dhabi Culture (DCT Abu Dhabi)",
+   "type": "official",
+   "url": "https://abudhabiculture.ae/en/Cultural-Sites/Museums/Al-Dhafra-Fort"
+  },
+  "vad_fort": {
+   "title": "Al Dhafra Fort",
+   "publisher": "Experience Abu Dhabi (DCT Abu Dhabi)",
+   "type": "official",
+   "url": "https://visitabudhabi.ae/en/things-to-do/culture/heritage/al-dhafra-fort"
+  },
+  "adc_evenings": {
+   "title": "Al Dhafra Fort Evenings (2025–26 season)",
+   "publisher": "Abu Dhabi Culture (DCT Abu Dhabi)",
+   "type": "official",
+   "url": "https://abudhabiculture.ae/en/Events/Al-Dhafra-Fort-Evenings"
+  },
+  "adc_delma": {
+   "title": "Delma Museum",
+   "publisher": "Abu Dhabi Culture (DCT Abu Dhabi)",
+   "type": "official",
+   "url": "https://abudhabiculture.ae/en/Abu-Dhabi-Museums/Delma-Museum"
+  },
+  "mo_delma": {
+   "title": "DCT Abu Dhabi reopens Delma Museum following restoration",
+   "publisher": "Abu Dhabi Media Office",
+   "type": "official",
+   "url": "https://www.mediaoffice.abudhabi/en/arts-culture/department-of-culture-and-tourism-abu-dhabi-reopens-delma-museum-following-restoration/"
+  },
+  "adc_open": {
+   "title": "Activation of Liwa Forts – Call for Proposals",
+   "publisher": "Abu Dhabi Culture (DCT Abu Dhabi)",
+   "type": "official",
+   "url": "https://abudhabiculture.ae/en/open-call"
+  },
+  "vad_sby": {
+   "title": "Sir Bani Yas Island",
+   "publisher": "Experience Abu Dhabi (DCT Abu Dhabi)",
+   "type": "official",
+   "url": "https://visitabudhabi.ae/en/where-to-go/islands/sir-bani-yas-island"
+  },
+  "vad_awp": {
+   "title": "Arabian Wildlife Park",
+   "publisher": "Experience Abu Dhabi (DCT Abu Dhabi)",
+   "type": "official",
+   "url": "https://visitabudhabi.ae/en/things-to-do/nature-and-wildlife/wildlife/arabian-wildlife-park"
+  },
+  "wam_dhafra": {
+   "title": "20th Al Dhafra Festival to kick off in Suwaihan tomorrow",
+   "publisher": "WAM",
+   "type": "official",
+   "url": "https://www.wam.ae/en/article/17hrxgn-20th-dhafra-festival-kick-off-suwaihan-tomorrow"
+  },
+  "wam_dates": {
+   "title": "Al Dhafra Dates Festival to open on Friday with Kuwait as Guest of Honour",
+   "publisher": "WAM",
+   "type": "official",
+   "url": "https://www.wam.ae/en/article/c2r7izp-dhafra-dates-festival-open-friday-with-kuwait"
+  },
+  "mo_dates": {
+   "title": "5th Al Dhafra Dates Festival to take place in Al Dhafra Region",
+   "publisher": "Abu Dhabi Media Office",
+   "type": "official",
+   "url": "https://www.mediaoffice.abudhabi/en/arts-culture/under-the-patronage-of-hamdan-bin-zayed-5th-al-dhafra-dates-festival-to-take-place-in-al-dhafra-region/"
+  },
+  "gn_rail": {
+   "title": "Etihad Rail to Liwa and Madinat Zayed: ticket prices, train times and how to book",
+   "publisher": "Gulf News",
+   "type": "news",
+   "url": "https://gulfnews.com/uae/transport/etihad-rail-liwa-madinat-zayed-ticket-prices-train-times-1.500765486"
+  },
+  "gn_rail2": {
+   "title": "Etihad Rail opens Liwa and Madinat Zayed stations",
+   "publisher": "Gulf News",
+   "type": "news",
+   "url": "https://gulfnews.com/uae/abu-dhabi/etihad-rail-opens-liwa-and-madinat-zayed-stations-train-timings-fares-and-first-journey-1.500765996"
+  },
+  "kt_rail8": {
+   "title": "Etihad Rail to run 8 daily Abu Dhabi–Liwa train trips for festival until Jan 3",
+   "publisher": "Khaleej Times",
+   "type": "news",
+   "url": "https://www.khaleejtimes.com/uae/transport/etihad-rail-8-daily-train-trips-liwa-festival-abu-dhabi"
+  },
+  "kt_rail_inaug": {
+   "title": "Sheikh Hamdan bin Zayed inaugurates Etihad Rail's Liwa, Madinat Zayed stations (WAM)",
+   "publisher": "Khaleej Times / WAM",
+   "type": "news",
+   "url": "https://www.khaleejtimes.com/uae/transport/liwa-madinat-zayed-stations-inauguration"
+  },
+  "etihad_qas": {
+   "title": "Qasr Al Sarab Resort",
+   "publisher": "Etihad Airways destination guide",
+   "type": "commercial",
+   "url": "https://www.etihad.com/en/abu-dhabi/hotels/qasr-al-sarab-resort"
+  },
+  "qas_pdf": {
+   "title": "Qasr Al Sarab activities brochure",
+   "publisher": "Anantara",
+   "type": "official",
+   "url": "https://www.anantara.com/uploads/minor/anantara/documents/qasr-al-sarab-desert-resort-by-anantara/leisure/2021/qasr-al-sarab---activities-brochure-web.pdf?la=en"
+  },
+  "hc_liwa": {
+   "title": "Liwa Hotel Abu Dhabi",
+   "publisher": "Hotels.com",
+   "type": "commercial",
+   "url": "https://uk.hotels.com/ho2040805760/liwa-hotel-abu-dhabi-mezaira-a-united-arab-emirates"
+  },
+  "bk_liwa": {
+   "title": "Liwa Hotel",
+   "publisher": "Booking.com",
+   "type": "commercial",
+   "url": "https://booking.com/hotel/ae/liwa.html"
+  },
+  "hc_aldhafra": {
+   "title": "Aldhafra Resort, Vignette Collection by IHG (also known as Tilal Liwa Hotel)",
+   "publisher": "Hotels.com",
+   "type": "commercial",
+   "url": "https://au.hotels.com/ho2929660832/aldhafra-resort-vignette-collection-an-ihg-hotel"
+  },
+  "ex_mez": {
+   "title": "Mezaira'a travel guide",
+   "publisher": "Expedia",
+   "type": "commercial",
+   "url": "https://expedia.co.uk/Mezairaa.dx6144498"
+  }
+ }
+}

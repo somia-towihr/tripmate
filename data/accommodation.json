@@ -1,0 +1,336 @@
+{
+ "collection": "accommodation",
+ "schema_version": 1,
+ "verified": "2026-12-10",
+ "records": [
+  {
+   "id": "st-qasr-al-sarab",
+   "type": "accommodation",
+   "category": "resort",
+   "name": {
+    "en": "Qasr Al Sarab Desert Resort by Anantara",
+    "ar": "منتجع قصر السراب الصحراوي من أنانتارا"
+   },
+   "description": {
+    "en": "Desert resort in the Empty Quarter. Kids' Club ages 3–10, Teens' Club 11–18; horse riding October–May; camel trekking and desert walks.",
+    "ar": "منتجع صحراوي في الربع الخالي. نادٍ للأطفال من 3 إلى 10 سنوات ونادٍ لليافعين من 11 إلى 18 سنة، وركوب الخيل من أكتوبر إلى مايو، وجولات على الجمال ونزهات صحراوية."
+   },
+   "area": {
+    "en": "Qasr Al Sarab Road, Liwa desert",
+    "ar": "طريق قصر السراب، صحراء ليوا"
+   },
+   "location": {
+    "lat": null,
+    "lng": null,
+    "maps_url": null
+   },
+   "interests": [
+    "calm",
+    "dune"
+   ],
+   "ages": {
+    "kids": true,
+    "teens": true,
+    "adults": true,
+    "seniors": null
+   },
+   "price": null,
+   "hours": null,
+   "dates": null,
+   "months": null,
+   "booking_url": null,
+   "phone": "+971 2 886 2088",
+   "local_business": false,
+   "partner": false,
+   "status": "verified",
+   "notes": "Room prices vary by date – not stored.",
+   "sources": [
+    {
+     "title": "Qasr Al Sarab Resort",
+     "publisher": "Etihad Airways destination guide",
+     "type": "commercial",
+     "url": "https://www.etihad.com/en/abu-dhabi/hotels/qasr-al-sarab-resort"
+    },
+    {
+     "title": "Qasr Al Sarab activities brochure",
+     "publisher": "Anantara",
+     "type": "official",
+     "url": "https://www.anantara.com/uploads/minor/anantara/documents/qasr-al-sarab-desert-resort-by-anantara/leisure/2021/qasr-al-sarab---activities-brochure-web.pdf?la=en"
+    }
+   ],
+   "verified": "2026-12-10",
+   "planner": null
+  },
+  {
+   "id": "st-liwa-hotel",
+   "type": "accommodation",
+   "category": "hotel",
+   "name": {
+    "en": "Liwa Hotel",
+    "ar": "فندق ليوا"
+   },
+   "description": {
+    "en": "Hotel in Mezaira'a, about 2 km from Mezaira'a Fort; rooms, suites, family rooms and villas; outdoor pool; 2 restaurants.",
+    "ar": "فندق في المزيرعة على بُعد نحو 2 كم من حصن المزيرعة، يضم غرفاً وأجنحة وغرفاً عائلية وفللاً ومسبحاً خارجياً ومطعمين."
+   },
+   "area": {
+    "en": "Mezaira'a, Liwa",
+    "ar": "المزيرعة، ليوا"
+   },
+   "location": {
+    "lat": null,
+    "lng": null,
+    "maps_url": null
+   },
+   "interests": [
+    "calm"
+   ],
+   "ages": {
+    "kids": null,
+    "teens": null,
+    "adults": null,
+    "seniors": null
+   },
+   "price": null,
+   "hours": null,
+   "dates": null,
+   "months": null,
+   "booking_url": null,
+   "phone": null,
+   "local_business": false,
+   "partner": false,
+   "status": "partially_verified",
+   "notes": "Booking-site information; prices vary – not stored.",
+   "sources": [
+    {
+     "title": "Liwa Hotel Abu Dhabi",
+     "publisher": "Hotels.com",
+     "type": "commercial",
+     "url": "https://uk.hotels.com/ho2040805760/liwa-hotel-abu-dhabi-mezaira-a-united-arab-emirates"
+    },
+    {
+     "title": "Liwa Hotel",
+     "publisher": "Booking.com",
+     "type": "commercial",
+     "url": "https://booking.com/hotel/ae/liwa.html"
+    }
+   ],
+   "verified": "2026-12-10",
+   "planner": null
+  },
+  {
+   "id": "st-aldhafra-resort",
+   "type": "accommodation",
+   "category": "resort",
+   "name": {
+    "en": "Aldhafra Resort, Vignette Collection by IHG (formerly Tilal Liwa)",
+    "ar": "منتجع الظفرة، فيجنيت كوليكشن من IHG (تلال ليوا سابقاً)"
+   },
+   "description": {
+    "en": "Desert resort near Madinat Zayed with an outdoor pool; about 50 minutes' drive to Mezaira'a Fort.",
+    "ar": "منتجع صحراوي قرب مدينة زايد مع مسبح خارجي، ويبعد نحو 50 دقيقة بالسيارة عن حصن المزيرعة."
+   },
+   "area": {
+    "en": "Madinat Zayed, Al Dhafra",
+    "ar": "مدينة زايد، الظفرة"
+   },
+   "location": {
+    "lat": null,
+    "lng": null,
+    "maps_url": null
+   },
+   "interests": [
+    "calm"
+   ],
+   "ages": {
+    "kids": null,
+    "teens": null,
+    "adults": null,
+    "seniors": null
+   },
+   "price": null,
+   "hours": null,
+   "dates": null,
+   "months": null,
+   "booking_url": null,
+   "phone": null,
+   "local_business": false,
+   "partner": false,
+   "status": "partially_verified",
+   "notes": "Booking-site information; prices vary – not stored.",
+   "sources": [
+    {
+     "title": "Aldhafra Resort, Vignette Collection by IHG (also known as Tilal Liwa Hotel)",
+     "publisher": "Hotels.com",
+     "type": "commercial",
+     "url": "https://au.hotels.com/ho2929660832/aldhafra-resort-vignette-collection-an-ihg-hotel"
+    }
+   ],
+   "verified": "2026-12-10",
+   "planner": null
+  },
+  {
+   "id": "st-western-hotel-liwa",
+   "type": "accommodation",
+   "category": "hotel",
+   "name": {
+    "en": "Western Hotel Liwa",
+    "ar": "فندق الغربية ليوا"
+   },
+   "description": {
+    "en": "4-star hotel in Mezaira'a near Mezaira'a Fort; free Wi-Fi and parking; 2 restaurants.",
+    "ar": "فندق 4 نجوم في المزيرعة قرب حصن المزيرعة، مع إنترنت ومواقف مجانية ومطعمين."
+   },
+   "area": {
+    "en": "Mezaira'a, Liwa",
+    "ar": "المزيرعة، ليوا"
+   },
+   "location": {
+    "lat": null,
+    "lng": null,
+    "maps_url": null
+   },
+   "interests": [
+    "calm"
+   ],
+   "ages": {
+    "kids": null,
+    "teens": null,
+    "adults": null,
+    "seniors": null
+   },
+   "price": null,
+   "hours": null,
+   "dates": null,
+   "months": null,
+   "booking_url": null,
+   "phone": null,
+   "local_business": false,
+   "partner": false,
+   "status": "partially_verified",
+   "notes": "Booking-site information; prices vary – not stored.",
+   "sources": [
+    {
+     "title": "Mezaira'a travel guide",
+     "publisher": "Expedia",
+     "type": "commercial",
+     "url": "https://expedia.co.uk/Mezairaa.dx6144498"
+    }
+   ],
+   "verified": "2026-12-10",
+   "planner": null
+  },
+  {
+   "id": "st-bab-al-nojoum-liwa",
+   "type": "accommodation",
+   "category": "camp",
+   "name": {
+    "en": "Bab Al Nojoum Bateen Liwa",
+    "ar": "باب النجوم بطين ليوا"
+   },
+   "description": {
+    "en": "Desert stay on Tal Murib Road, Mezaira'a.",
+    "ar": "إقامة صحراوية على طريق تل مرعب في المزيرعة."
+   },
+   "area": {
+    "en": "Tal Murib Road, Mezaira'a",
+    "ar": "طريق تل مرعب، المزيرعة"
+   },
+   "location": {
+    "lat": null,
+    "lng": null,
+    "maps_url": null
+   },
+   "interests": [
+    "calm",
+    "dune"
+   ],
+   "ages": {
+    "kids": null,
+    "teens": null,
+    "adults": null,
+    "seniors": null
+   },
+   "price": null,
+   "hours": null,
+   "dates": null,
+   "months": null,
+   "booking_url": null,
+   "phone": null,
+   "local_business": false,
+   "partner": false,
+   "status": "partially_verified",
+   "notes": "Booking-site information; prices vary – not stored.",
+   "sources": [
+    {
+     "title": "Mezaira'a travel guide",
+     "publisher": "Expedia",
+     "type": "commercial",
+     "url": "https://expedia.co.uk/Mezairaa.dx6144498"
+    }
+   ],
+   "verified": "2026-12-10",
+   "planner": null
+  },
+  {
+   "id": "st-festival-camping",
+   "type": "accommodation",
+   "category": "camp",
+   "name": {
+    "en": "Festival camping & RV spaces",
+    "ar": "مواقع التخييم والكرفانات في المهرجان"
+   },
+   "description": {
+    "en": "Camping and RV spaces at Liwa International Festival, booked through the official festival app.",
+    "ar": "مواقع للتخييم والكرفانات في مهرجان ليوا الدولي، تُحجز عبر التطبيق الرسمي للمهرجان."
+   },
+   "area": {
+    "en": "Tal Moreeb, Liwa",
+    "ar": "تل مرعب، ليوا"
+   },
+   "location": {
+    "lat": null,
+    "lng": null,
+    "maps_url": null
+   },
+   "interests": [
+    "dune",
+    "fest"
+   ],
+   "ages": {
+    "kids": null,
+    "teens": null,
+    "adults": null,
+    "seniors": null
+   },
+   "price": null,
+   "hours": null,
+   "dates": [
+    {
+     "start": "2026-12-11",
+     "end": "2027-01-02"
+    }
+   ],
+   "months": [
+    12,
+    1
+   ],
+   "booking_url": null,
+   "phone": null,
+   "local_business": false,
+   "partner": false,
+   "status": "partially_verified",
+   "notes": "Prices and rules not verified.",
+   "sources": [
+    {
+     "title": "Abu Dhabi's Liwa festival returns on December 11; official app to be launched",
+     "publisher": "Khaleej Times",
+     "type": "news",
+     "url": "https://www.khaleejtimes.com/travel/uae-attractions/abu-dhabi-liwa-international-festival-2026-start-official-app"
+    }
+   ],
+   "verified": "2026-12-10",
+   "planner": null
+  }
+ ]
+}

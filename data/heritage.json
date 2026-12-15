@@ -1,0 +1,538 @@
+{
+ "collection": "heritage",
+ "schema_version": 1,
+ "verified": "2026-12-10",
+ "records": [
+  {
+   "id": "hr-mezairaa-fort",
+   "type": "heritage",
+   "category": "fort",
+   "name": {
+    "en": "Mezaira'a Fort",
+    "ar": "حصن المزيرعة"
+   },
+   "description": {
+    "en": "Historic Liwa fort. A cultural experience inspired by Liwa's history and heritage during Liwa 2027. Opening hours not published.",
+    "ar": "حصن تاريخي في ليوا. تجربة ثقافية مستوحاة من تاريخ ليوا وتراثها خلال مهرجان ليوا 2027. لم تُنشر ساعات العمل."
+   },
+   "area": {
+    "en": "Liwa, Al Dhafra",
+    "ar": "ليوا، الظفرة"
+   },
+   "location": {
+    "lat": null,
+    "lng": null,
+    "maps_url": null
+   },
+   "interests": [
+    "her",
+    "photo"
+   ],
+   "ages": {
+    "kids": null,
+    "teens": null,
+    "adults": null,
+    "seniors": null
+   },
+   "price": null,
+   "hours": null,
+   "dates": [
+    {
+     "start": "2026-12-11",
+     "end": "2027-01-02"
+    }
+   ],
+   "months": [
+    12,
+    1
+   ],
+   "booking_url": null,
+   "phone": null,
+   "local_business": false,
+   "partner": false,
+   "status": "verified",
+   "notes": "Activation tied to Liwa 2027 dates; year-round access/hours not confirmed.",
+   "sources": [
+    {
+     "title": "Abu Dhabi's Liwa festival returns on December 11; official app to be launched",
+     "publisher": "Khaleej Times",
+     "type": "news",
+     "url": "https://www.khaleejtimes.com/travel/uae-attractions/abu-dhabi-liwa-international-festival-2026-start-official-app"
+    },
+    {
+     "title": "Activation of Liwa Forts – Call for Proposals",
+     "publisher": "Abu Dhabi Culture (DCT Abu Dhabi)",
+     "type": "official",
+     "url": "https://abudhabiculture.ae/en/open-call"
+    }
+   ],
+   "verified": "2026-12-10",
+   "planner": {
+    "slot": "morning",
+    "zone": "forts",
+    "effort": 1,
+    "groups": [
+     "family",
+     "couple",
+     "solo",
+     "friends"
+    ],
+    "duration_min": 60
+   }
+  },
+  {
+   "id": "hr-khanour-fort",
+   "type": "heritage",
+   "category": "fort",
+   "name": {
+    "en": "Khanour Fort",
+    "ar": "حصن خنور"
+   },
+   "description": {
+    "en": "Historic Liwa fort. Traditional Emirati crafts during Liwa 2027. Opening hours not published.",
+    "ar": "حصن تاريخي في ليوا. حِرف إماراتية تقليدية خلال مهرجان ليوا 2027. لم تُنشر ساعات العمل."
+   },
+   "area": {
+    "en": "Liwa, Al Dhafra",
+    "ar": "ليوا، الظفرة"
+   },
+   "location": {
+    "lat": null,
+    "lng": null,
+    "maps_url": null
+   },
+   "interests": [
+    "her",
+    "craft"
+   ],
+   "ages": {
+    "kids": null,
+    "teens": null,
+    "adults": null,
+    "seniors": null
+   },
+   "price": null,
+   "hours": null,
+   "dates": [
+    {
+     "start": "2026-12-11",
+     "end": "2027-01-02"
+    }
+   ],
+   "months": [
+    12,
+    1
+   ],
+   "booking_url": null,
+   "phone": null,
+   "local_business": false,
+   "partner": false,
+   "status": "verified",
+   "notes": "Activation tied to Liwa 2027 dates; year-round access/hours not confirmed.",
+   "sources": [
+    {
+     "title": "Abu Dhabi's Liwa festival returns on December 11; official app to be launched",
+     "publisher": "Khaleej Times",
+     "type": "news",
+     "url": "https://www.khaleejtimes.com/travel/uae-attractions/abu-dhabi-liwa-international-festival-2026-start-official-app"
+    },
+    {
+     "title": "Activation of Liwa Forts – Call for Proposals",
+     "publisher": "Abu Dhabi Culture (DCT Abu Dhabi)",
+     "type": "official",
+     "url": "https://abudhabiculture.ae/en/open-call"
+    }
+   ],
+   "verified": "2026-12-10",
+   "planner": {
+    "slot": "afternoon",
+    "zone": "forts",
+    "effort": 1,
+    "groups": [
+     "family",
+     "couple",
+     "solo",
+     "friends"
+    ],
+    "duration_min": 60
+   }
+  },
+  {
+   "id": "hr-dhafeer-fort",
+   "type": "heritage",
+   "category": "fort",
+   "name": {
+    "en": "Dhafeer Fort",
+    "ar": "حصن ظفير"
+   },
+   "description": {
+    "en": "Historic Liwa fort. Retail and dining activation during Liwa 2027. Opening hours not published.",
+    "ar": "حصن تاريخي في ليوا. متاجر ومطاعم ضمن فعاليات مهرجان ليوا 2027. لم تُنشر ساعات العمل."
+   },
+   "area": {
+    "en": "Liwa, Al Dhafra",
+    "ar": "ليوا، الظفرة"
+   },
+   "location": {
+    "lat": null,
+    "lng": null,
+    "maps_url": null
+   },
+   "interests": [
+    "her",
+    "food"
+   ],
+   "ages": {
+    "kids": null,
+    "teens": null,
+    "adults": null,
+    "seniors": null
+   },
+   "price": null,
+   "hours": null,
+   "dates": [
+    {
+     "start": "2026-12-11",
+     "end": "2027-01-02"
+    }
+   ],
+   "months": [
+    12,
+    1
+   ],
+   "booking_url": null,
+   "phone": null,
+   "local_business": false,
+   "partner": false,
+   "status": "verified",
+   "notes": "Activation tied to Liwa 2027 dates; year-round access/hours not confirmed.",
+   "sources": [
+    {
+     "title": "Abu Dhabi's Liwa festival returns on December 11; official app to be launched",
+     "publisher": "Khaleej Times",
+     "type": "news",
+     "url": "https://www.khaleejtimes.com/travel/uae-attractions/abu-dhabi-liwa-international-festival-2026-start-official-app"
+    },
+    {
+     "title": "Activation of Liwa Forts – Call for Proposals",
+     "publisher": "Abu Dhabi Culture (DCT Abu Dhabi)",
+     "type": "official",
+     "url": "https://abudhabiculture.ae/en/open-call"
+    }
+   ],
+   "verified": "2026-12-10",
+   "planner": {
+    "slot": "afternoon",
+    "zone": "forts",
+    "effort": 1,
+    "groups": [
+     "family",
+     "couple",
+     "solo",
+     "friends"
+    ],
+    "duration_min": 60
+   }
+  },
+  {
+   "id": "hr-al-meel-fort",
+   "type": "heritage",
+   "category": "fort",
+   "name": {
+    "en": "Al Meel Fort",
+    "ar": "حصن الميل"
+   },
+   "description": {
+    "en": "Historic Liwa fort. Retail and dining activation during Liwa 2027. Opening hours not published.",
+    "ar": "حصن تاريخي في ليوا. متاجر ومطاعم ضمن فعاليات مهرجان ليوا 2027. لم تُنشر ساعات العمل."
+   },
+   "area": {
+    "en": "Liwa, Al Dhafra",
+    "ar": "ليوا، الظفرة"
+   },
+   "location": {
+    "lat": null,
+    "lng": null,
+    "maps_url": null
+   },
+   "interests": [
+    "her",
+    "food"
+   ],
+   "ages": {
+    "kids": null,
+    "teens": null,
+    "adults": null,
+    "seniors": null
+   },
+   "price": null,
+   "hours": null,
+   "dates": [
+    {
+     "start": "2026-12-11",
+     "end": "2027-01-02"
+    }
+   ],
+   "months": [
+    12,
+    1
+   ],
+   "booking_url": null,
+   "phone": null,
+   "local_business": false,
+   "partner": false,
+   "status": "verified",
+   "notes": "Activation tied to Liwa 2027 dates; year-round access/hours not confirmed.",
+   "sources": [
+    {
+     "title": "Abu Dhabi's Liwa festival returns on December 11; official app to be launched",
+     "publisher": "Khaleej Times",
+     "type": "news",
+     "url": "https://www.khaleejtimes.com/travel/uae-attractions/abu-dhabi-liwa-international-festival-2026-start-official-app"
+    },
+    {
+     "title": "Activation of Liwa Forts – Call for Proposals",
+     "publisher": "Abu Dhabi Culture (DCT Abu Dhabi)",
+     "type": "official",
+     "url": "https://abudhabiculture.ae/en/open-call"
+    }
+   ],
+   "verified": "2026-12-10",
+   "planner": {
+    "slot": "afternoon",
+    "zone": "forts",
+    "effort": 1,
+    "groups": [
+     "family",
+     "couple",
+     "solo",
+     "friends"
+    ],
+    "duration_min": 60
+   }
+  },
+  {
+   "id": "hr-al-yabana-fort",
+   "type": "heritage",
+   "category": "fort",
+   "name": {
+    "en": "Al Yabana Fort",
+    "ar": "حصن اليبانة"
+   },
+   "description": {
+    "en": "Historic Liwa fort. Retail and dining activation during Liwa 2027. Opening hours not published.",
+    "ar": "حصن تاريخي في ليوا. متاجر ومطاعم ضمن فعاليات مهرجان ليوا 2027. لم تُنشر ساعات العمل."
+   },
+   "area": {
+    "en": "Liwa, Al Dhafra",
+    "ar": "ليوا، الظفرة"
+   },
+   "location": {
+    "lat": null,
+    "lng": null,
+    "maps_url": null
+   },
+   "interests": [
+    "her",
+    "food"
+   ],
+   "ages": {
+    "kids": null,
+    "teens": null,
+    "adults": null,
+    "seniors": null
+   },
+   "price": null,
+   "hours": null,
+   "dates": [
+    {
+     "start": "2026-12-11",
+     "end": "2027-01-02"
+    }
+   ],
+   "months": [
+    12,
+    1
+   ],
+   "booking_url": null,
+   "phone": null,
+   "local_business": false,
+   "partner": false,
+   "status": "verified",
+   "notes": "Activation tied to Liwa 2027 dates; year-round access/hours not confirmed.",
+   "sources": [
+    {
+     "title": "Abu Dhabi's Liwa festival returns on December 11; official app to be launched",
+     "publisher": "Khaleej Times",
+     "type": "news",
+     "url": "https://www.khaleejtimes.com/travel/uae-attractions/abu-dhabi-liwa-international-festival-2026-start-official-app"
+    },
+    {
+     "title": "Activation of Liwa Forts – Call for Proposals",
+     "publisher": "Abu Dhabi Culture (DCT Abu Dhabi)",
+     "type": "official",
+     "url": "https://abudhabiculture.ae/en/open-call"
+    }
+   ],
+   "verified": "2026-12-10",
+   "planner": {
+    "slot": "afternoon",
+    "zone": "forts",
+    "effort": 1,
+    "groups": [
+     "family",
+     "couple",
+     "solo",
+     "friends"
+    ],
+    "duration_min": 60
+   }
+  },
+  {
+   "id": "hr-al-dhafra-fort",
+   "type": "heritage",
+   "category": "museum",
+   "name": {
+    "en": "Al Dhafra Fort (museum)",
+    "ar": "حصن الظفرة (متحف)"
+   },
+   "description": {
+    "en": "Built in 2017 in the style of Abu Dhabi's historic forts, next to the historic Hosn Al Sirra; exhibition on Al Dhafra's history and way of life.",
+    "ar": "بُني عام 2017 على طراز حصون أبوظبي التاريخية بجوار حصن السرّة التاريخي، ويضم معرضاً عن تاريخ الظفرة وأسلوب حياة أهلها."
+   },
+   "area": {
+    "en": "Sayh Al Surra, Al Dhafra",
+    "ar": "سيح السرّة، الظفرة"
+   },
+   "location": {
+    "lat": null,
+    "lng": null,
+    "maps_url": null
+   },
+   "interests": [
+    "her"
+   ],
+   "ages": {
+    "kids": null,
+    "teens": null,
+    "adults": null,
+    "seniors": null
+   },
+   "price": null,
+   "hours": {
+    "en": "Daily 9 am – 2:30 pm; Friday 9 am – 12 pm",
+    "ar": "يومياً 9 صباحاً – 2:30 ظهراً؛ الجمعة 9 صباحاً – 12 ظهراً"
+   },
+   "dates": null,
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "booking_url": null,
+   "phone": null,
+   "local_business": false,
+   "partner": false,
+   "status": "verified",
+   "notes": null,
+   "sources": [
+    {
+     "title": "Al Dhafra Fort",
+     "publisher": "Abu Dhabi Culture (DCT Abu Dhabi)",
+     "type": "official",
+     "url": "https://abudhabiculture.ae/en/Cultural-Sites/Museums/Al-Dhafra-Fort"
+    },
+    {
+     "title": "Al Dhafra Fort",
+     "publisher": "Experience Abu Dhabi (DCT Abu Dhabi)",
+     "type": "official",
+     "url": "https://visitabudhabi.ae/en/things-to-do/culture/heritage/al-dhafra-fort"
+    }
+   ],
+   "verified": "2026-12-10",
+   "planner": null
+  },
+  {
+   "id": "hr-delma-museum",
+   "type": "heritage",
+   "category": "museum",
+   "name": {
+    "en": "Delma Museum (Bait Al Muraikhi)",
+    "ar": "متحف دلما (بيت المريخي)"
+   },
+   "description": {
+    "en": "Former home of pearl merchant Mohammed bin Jasim Al Muraikhi on Delma Island, 42 km off the coast; pearling-era artefacts. Reopened Nov 2023.",
+    "ar": "البيت السابق لتاجر اللؤلؤ محمد بن جاسم المريخي في جزيرة دلما على بُعد 42 كم من الساحل، ويعرض مقتنيات من حقبة الغوص على اللؤلؤ. أُعيد افتتاحه في نوفمبر 2023."
+   },
+   "area": {
+    "en": "Delma Island, Al Dhafra",
+    "ar": "جزيرة دلما، الظفرة"
+   },
+   "location": {
+    "lat": null,
+    "lng": null,
+    "maps_url": null
+   },
+   "interests": [
+    "her"
+   ],
+   "ages": {
+    "kids": null,
+    "teens": null,
+    "adults": null,
+    "seniors": null
+   },
+   "price": null,
+   "hours": {
+    "en": "Mon–Thu 10 AM – 6 PM; Fri–Sun 2 PM – 10 PM",
+    "ar": "الاثنين–الخميس 10 صباحاً – 6 مساءً؛ الجمعة–الأحد 2 – 10 مساءً"
+   },
+   "dates": null,
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "booking_url": null,
+   "phone": null,
+   "local_business": false,
+   "partner": false,
+   "status": "verified",
+   "notes": "Island access (ferry) details not verified here.",
+   "sources": [
+    {
+     "title": "Delma Museum",
+     "publisher": "Abu Dhabi Culture (DCT Abu Dhabi)",
+     "type": "official",
+     "url": "https://abudhabiculture.ae/en/Abu-Dhabi-Museums/Delma-Museum"
+    },
+    {
+     "title": "DCT Abu Dhabi reopens Delma Museum following restoration",
+     "publisher": "Abu Dhabi Media Office",
+     "type": "official",
+     "url": "https://www.mediaoffice.abudhabi/en/arts-culture/department-of-culture-and-tourism-abu-dhabi-reopens-delma-museum-following-restoration/"
+    }
+   ],
+   "verified": "2026-12-10",
+   "planner": null
+  }
+ ]
+}
