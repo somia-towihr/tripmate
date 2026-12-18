@@ -1,6 +1,636 @@
 {
  "collection": "dining",
  "schema_version": 1,
- "verified": "2026-12-10",
- "records": []
+ "verified": "2026-12-18",
+ "records": [
+  {
+   "id": "dn-green-liwa-oasis",
+   "type": "dining",
+   "category": "restaurant",
+   "name": {
+    "en": "Green Liwa Oasis Restaurant",
+    "ar": "مطعم واحة ليوا الخضراء"
+   },
+   "description": {
+    "en": "Outdoor Arabian specialities: local dates, camel meat and Mirfa fish",
+    "ar": "أطباق عربية في جلسة خارجية: تمور محلية ولحم إبل وسمك المرفأ"
+   },
+   "area": {
+    "en": "Liwa Hotel, Mezaira'a",
+    "ar": "فندق ليوا، مزيرعة"
+   },
+   "location": {
+    "lat": null,
+    "lng": null,
+    "maps_url": null
+   },
+   "interests": [
+    "food"
+   ],
+   "ages": {
+    "kids": null,
+    "teens": null,
+    "adults": null,
+    "seniors": null
+   },
+   "price": null,
+   "hours": null,
+   "dates": null,
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "booking_url": null,
+   "phone": "+971 2 894 8000",
+   "local_business": false,
+   "partner": false,
+   "status": "verified",
+   "notes": "Hours not published; call the hotel.",
+   "sources": [
+    {
+     "title": "Liwa Hotel: a majestic oasis in Abu Dhabi",
+     "publisher": "Bayut MyBayut",
+     "type": "editorial",
+     "url": "https://www.bayut.com/mybayut/liwa-hotel-abu-dhabi/"
+    }
+   ],
+   "verified": "2026-12-18",
+   "cuisine": {
+    "en": "Arabian",
+    "ar": "عربي"
+   },
+   "planner": {
+    "slot": "dinner",
+    "zone": "liwa",
+    "effort": 1,
+    "groups": [
+     "family",
+     "couple",
+     "friends",
+     "solo"
+    ],
+    "duration_min": 75
+   }
+  },
+  {
+   "id": "dn-wheeda",
+   "type": "dining",
+   "category": "restaurant",
+   "name": {
+    "en": "Wheeda Restaurant",
+    "ar": "مطعم وهيدة"
+   },
+   "description": {
+    "en": "All-day restaurant: Lebanese, Moroccan, Turkish and Levantine dishes",
+    "ar": "مطعم طوال اليوم: أطباق لبنانية ومغربية وتركية وشامية"
+   },
+   "area": {
+    "en": "Liwa Hotel, Mezaira'a",
+    "ar": "فندق ليوا، مزيرعة"
+   },
+   "location": {
+    "lat": null,
+    "lng": null,
+    "maps_url": null
+   },
+   "interests": [
+    "food"
+   ],
+   "ages": {
+    "kids": null,
+    "teens": null,
+    "adults": null,
+    "seniors": null
+   },
+   "price": null,
+   "hours": {
+    "en": "All day",
+    "ar": "طوال اليوم"
+   },
+   "dates": null,
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "booking_url": null,
+   "phone": "+971 2 894 8000",
+   "local_business": false,
+   "partner": false,
+   "status": "verified",
+   "notes": "",
+   "sources": [
+    {
+     "title": "Liwa Hotel: a majestic oasis in Abu Dhabi",
+     "publisher": "Bayut MyBayut",
+     "type": "editorial",
+     "url": "https://www.bayut.com/mybayut/liwa-hotel-abu-dhabi/"
+    }
+   ],
+   "verified": "2026-12-18",
+   "cuisine": {
+    "en": "Arabian & international",
+    "ar": "عربي وعالمي"
+   },
+   "planner": {
+    "slot": "lunch",
+    "zone": "liwa",
+    "effort": 1,
+    "groups": [
+     "family",
+     "couple",
+     "friends",
+     "solo"
+    ],
+    "duration_min": 75
+   }
+  },
+  {
+   "id": "dn-qas-ghadeer",
+   "type": "dining",
+   "category": "restaurant",
+   "name": {
+    "en": "Ghadeer",
+    "ar": "غدير"
+   },
+   "description": {
+    "en": "Global dishes by the pool",
+    "ar": "أطباق عالمية بجانب المسبح"
+   },
+   "area": {
+    "en": "Qasr Al Sarab, Liwa desert",
+    "ar": "قصر السراب، صحراء ليوا"
+   },
+   "location": {
+    "lat": null,
+    "lng": null,
+    "maps_url": null
+   },
+   "interests": [
+    "food"
+   ],
+   "ages": {
+    "kids": null,
+    "teens": null,
+    "adults": null,
+    "seniors": null
+   },
+   "price": null,
+   "hours": {
+    "en": "12:30 – 22:30",
+    "ar": "12:30 – 22:30"
+   },
+   "dates": null,
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "booking_url": "https://www.anantara.com/en/qasr-al-sarab-abu-dhabi/restaurants",
+   "phone": "+971 2 886 2088",
+   "local_business": false,
+   "partner": false,
+   "status": "verified",
+   "notes": "Non-hotel guests must reserve before arriving.",
+   "sources": [
+    {
+     "title": "Qasr Al Sarab – Dining",
+     "publisher": "Anantara Qasr Al Sarab (official)",
+     "type": "official",
+     "url": "https://www.anantara.com/en/qasr-al-sarab-abu-dhabi/restaurants"
+    }
+   ],
+   "verified": "2026-12-18",
+   "cuisine": {
+    "en": "International",
+    "ar": "عالمي"
+   },
+   "planner": {
+    "slot": "lunch",
+    "zone": "desert",
+    "effort": 1,
+    "groups": [
+     "family",
+     "couple",
+     "friends",
+     "solo"
+    ],
+    "duration_min": 75
+   }
+  },
+  {
+   "id": "dn-qas-amanie",
+   "type": "dining",
+   "category": "restaurant",
+   "name": {
+    "en": "Amanie",
+    "ar": "أماني"
+   },
+   "description": {
+    "en": "Mediterranean lunch and dinner",
+    "ar": "غداء وعشاء متوسطي"
+   },
+   "area": {
+    "en": "Qasr Al Sarab, Liwa desert",
+    "ar": "قصر السراب، صحراء ليوا"
+   },
+   "location": {
+    "lat": null,
+    "lng": null,
+    "maps_url": null
+   },
+   "interests": [
+    "food"
+   ],
+   "ages": {
+    "kids": null,
+    "teens": null,
+    "adults": null,
+    "seniors": null
+   },
+   "price": null,
+   "hours": {
+    "en": "Lunch 12:30 – 17:00 · Dinner 18:30 – 22:00",
+    "ar": "غداء 12:30 – 17:00 · عشاء 18:30 – 22:00"
+   },
+   "dates": null,
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "booking_url": "https://www.anantara.com/en/qasr-al-sarab-abu-dhabi/restaurants",
+   "phone": "+971 2 886 2088",
+   "local_business": false,
+   "partner": false,
+   "status": "verified",
+   "notes": "Non-hotel guests must reserve before arriving.",
+   "sources": [
+    {
+     "title": "Qasr Al Sarab – Dining",
+     "publisher": "Anantara Qasr Al Sarab (official)",
+     "type": "official",
+     "url": "https://www.anantara.com/en/qasr-al-sarab-abu-dhabi/restaurants"
+    }
+   ],
+   "verified": "2026-12-18",
+   "cuisine": {
+    "en": "Mediterranean",
+    "ar": "متوسطي"
+   },
+   "planner": {
+    "slot": "lunch",
+    "zone": "desert",
+    "effort": 1,
+    "groups": [
+     "family",
+     "couple",
+     "friends",
+     "solo"
+    ],
+    "duration_min": 75
+   }
+  },
+  {
+   "id": "dn-qas-al-falaj",
+   "type": "dining",
+   "category": "restaurant",
+   "name": {
+    "en": "Al Falaj",
+    "ar": "الفلج"
+   },
+   "description": {
+    "en": "Middle Eastern dinner in the desert",
+    "ar": "عشاء شرق أوسطي في الصحراء"
+   },
+   "area": {
+    "en": "Qasr Al Sarab, Liwa desert",
+    "ar": "قصر السراب، صحراء ليوا"
+   },
+   "location": {
+    "lat": null,
+    "lng": null,
+    "maps_url": null
+   },
+   "interests": [
+    "food"
+   ],
+   "ages": {
+    "kids": null,
+    "teens": null,
+    "adults": null,
+    "seniors": null
+   },
+   "price": null,
+   "hours": {
+    "en": "Dinner 18:30 – 22:30",
+    "ar": "عشاء 18:30 – 22:30"
+   },
+   "dates": null,
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "booking_url": "https://www.anantara.com/en/qasr-al-sarab-abu-dhabi/restaurants",
+   "phone": "+971 2 886 2088",
+   "local_business": false,
+   "partner": false,
+   "status": "verified",
+   "notes": "Closed in summer; reopens October. Non-hotel guests must reserve.",
+   "sources": [
+    {
+     "title": "Qasr Al Sarab – Dining",
+     "publisher": "Anantara Qasr Al Sarab (official)",
+     "type": "official",
+     "url": "https://www.anantara.com/en/qasr-al-sarab-abu-dhabi/restaurants"
+    }
+   ],
+   "verified": "2026-12-18",
+   "cuisine": {
+    "en": "Middle Eastern",
+    "ar": "شرق أوسطي"
+   },
+   "planner": {
+    "slot": "dinner",
+    "zone": "desert",
+    "effort": 1,
+    "groups": [
+     "family",
+     "couple",
+     "friends",
+     "solo"
+    ],
+    "duration_min": 75
+   }
+  },
+  {
+   "id": "dn-qas-suhail",
+   "type": "dining",
+   "category": "restaurant",
+   "name": {
+    "en": "Suhail",
+    "ar": "سهيل"
+   },
+   "description": {
+    "en": "Rooftop grill with desert views",
+    "ar": "مشويات على السطح مع إطلالة على الصحراء"
+   },
+   "area": {
+    "en": "Qasr Al Sarab, Liwa desert",
+    "ar": "قصر السراب، صحراء ليوا"
+   },
+   "location": {
+    "lat": null,
+    "lng": null,
+    "maps_url": null
+   },
+   "interests": [
+    "food"
+   ],
+   "ages": {
+    "kids": null,
+    "teens": null,
+    "adults": null,
+    "seniors": null
+   },
+   "price": null,
+   "hours": {
+    "en": "Dinner 18:00 – 23:00",
+    "ar": "عشاء 18:00 – 23:00"
+   },
+   "dates": null,
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "booking_url": "https://www.anantara.com/en/qasr-al-sarab-abu-dhabi/restaurants",
+   "phone": "+971 2 886 2088",
+   "local_business": false,
+   "partner": false,
+   "status": "verified",
+   "notes": "Non-hotel guests must reserve before arriving.",
+   "sources": [
+    {
+     "title": "Qasr Al Sarab – Dining",
+     "publisher": "Anantara Qasr Al Sarab (official)",
+     "type": "official",
+     "url": "https://www.anantara.com/en/qasr-al-sarab-abu-dhabi/restaurants"
+    }
+   ],
+   "verified": "2026-12-18",
+   "cuisine": {
+    "en": "Latin American grill",
+    "ar": "مشويات لاتينية"
+   },
+   "planner": {
+    "slot": "dinner",
+    "zone": "desert",
+    "effort": 1,
+    "groups": [
+     "family",
+     "couple",
+     "friends",
+     "solo"
+    ],
+    "duration_min": 75
+   }
+  },
+  {
+   "id": "dn-aldhafra-badiya",
+   "type": "dining",
+   "category": "restaurant",
+   "name": {
+    "en": "Al Badiya",
+    "ar": "البادية"
+   },
+   "description": {
+    "en": "Arabic breakfast, local and international dishes",
+    "ar": "فطور عربي وأطباق محلية وعالمية"
+   },
+   "area": {
+    "en": "Aldhafra Resort, Madinat Zayed",
+    "ar": "منتجع الظفرة، مدينة زايد"
+   },
+   "location": {
+    "lat": null,
+    "lng": null,
+    "maps_url": null
+   },
+   "interests": [
+    "food"
+   ],
+   "ages": {
+    "kids": null,
+    "teens": null,
+    "adults": null,
+    "seniors": null
+   },
+   "price": null,
+   "hours": null,
+   "dates": null,
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "booking_url": null,
+   "phone": null,
+   "local_business": false,
+   "partner": false,
+   "status": "verified",
+   "notes": "On the way from Abu Dhabi to Liwa. Hours not published.",
+   "sources": [
+    {
+     "title": "Eat & Drink",
+     "publisher": "Aldhafra Resort (official)",
+     "type": "official",
+     "url": "https://aldhafraresort.com/eat-drink"
+    },
+    {
+     "title": "Al Badiya Restaurant",
+     "publisher": "Experience Abu Dhabi (DCT Abu Dhabi)",
+     "type": "official",
+     "url": "https://visitabudhabi.ae/en/where-to-go/dining-and-restaurants/al-badiya-restaurant"
+    }
+   ],
+   "verified": "2026-12-18",
+   "cuisine": {
+    "en": "International & Arabic",
+    "ar": "عالمي وعربي"
+   }
+  },
+  {
+   "id": "dn-aldhafra-jamr",
+   "type": "dining",
+   "category": "restaurant",
+   "name": {
+    "en": "Jamr",
+    "ar": "جمر"
+   },
+   "description": {
+    "en": "Wood-fired dishes with regional ingredients",
+    "ar": "أطباق على الحطب بمكونات محلية"
+   },
+   "area": {
+    "en": "Aldhafra Resort, Madinat Zayed",
+    "ar": "منتجع الظفرة، مدينة زايد"
+   },
+   "location": {
+    "lat": null,
+    "lng": null,
+    "maps_url": null
+   },
+   "interests": [
+    "food"
+   ],
+   "ages": {
+    "kids": null,
+    "teens": null,
+    "adults": null,
+    "seniors": null
+   },
+   "price": null,
+   "hours": null,
+   "dates": null,
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "booking_url": null,
+   "phone": null,
+   "local_business": false,
+   "partner": false,
+   "status": "verified",
+   "notes": "Hours not published.",
+   "sources": [
+    {
+     "title": "Eat & Drink",
+     "publisher": "Aldhafra Resort (official)",
+     "type": "official",
+     "url": "https://aldhafraresort.com/eat-drink"
+    }
+   ],
+   "verified": "2026-12-18",
+   "cuisine": {
+    "en": "Wood-fire grill",
+    "ar": "مشويات على الحطب"
+   }
+  }
+ ]
 }
