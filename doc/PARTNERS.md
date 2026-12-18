@@ -31,3 +31,12 @@ The reward after 6 stamps is still a sample until the partners confirm what they
 2. They tick the agreement box, which is their written consent to join and to have their details shown.
 3. The request is sent to the TripMate team's inbox (free FormSubmit service, no paid API) and the business sees a confirmation.
 4. The team reviews it, keeps the email as consent evidence, and adds the business to the site.
+
+## Consent evidence
+
+| Partner | Evidence |
+|---|---|
+| Rqaq House | [partner-proof-rqaq.png](partner-proof-rqaq.png) – Instagram chat: they sent their profile and details for TripMate and offered to share more |
+| The Chef Box | [partner-proof-chefbox.png](partner-proof-chefbox.png) – WhatsApp chat: asked "Do you agree?", they replied "Yes, we agree, of course" |
+
+Screenshots were taken by the team. No personal phone numbers are shown.

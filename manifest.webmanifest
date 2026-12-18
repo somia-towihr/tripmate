@@ -1,0 +1,18 @@
+{
+  "name": "TripMate – Beyond the Festival",
+  "short_name": "TripMate",
+  "description": "Plan your Al Dhafra and Liwa festival trip – bilingual trip planner.",
+  "start_url": "./index.html#home",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FBF6EE",
+  "theme_color": "#5A3E2B",
+  "lang": "en",
+  "dir": "auto",
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
