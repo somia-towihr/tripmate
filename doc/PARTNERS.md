@@ -34,6 +34,8 @@ The reward after 6 stamps is still a sample until the partners confirm what they
 
 ## Consent evidence
 
+One-file summary with both written replies: [TripMate-Partner-Consent-Evidence.pdf](TripMate-Partner-Consent-Evidence.pdf)
+
 | Partner | Evidence |
 |---|---|
 | Rqaq House | [partner-proof-rqaq.png](partner-proof-rqaq.png) – Instagram chat: they sent their profile and details for TripMate and offered to share more |

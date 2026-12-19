@@ -51,6 +51,7 @@ Details: [doc/IMPACT-AND-SUSTAINABILITY.md](doc/IMPACT-AND-SUSTAINABILITY.md).
 | **Where to eat** | Verified restaurants in Liwa, Mezaira'a and Qasr Al Sarab (hotel and official sources) appear as lunch and dinner stops, with a *Book a table* or *Call to book* button. |
 | **Accounts** | Email and password sign-in with Google Firebase: save trips and favourites across devices, reset a forgotten password, delete your data at any time. Guests can use everything without an account. |
 | **Use it like an app** | Can be added to the phone's home screen from the browser menu (web app manifest and offline cache). |
+| **Ask TripMate (chat)** | A chat button on every page, in English or Arabic (RTL). Quick actions for planning, activities, location, opening times, facilities and FAQ. Answers come only from the editable knowledge file [`chatbot/tripmate-knowledge.json`](chatbot/tripmate-knowledge.json), each with its source and update date; unclear questions get a short clarifying question, and it says so when it can’t confirm something. Local and rule-based: no API key, no paid AI. How to edit: [chatbot/README.md](chatbot/README.md). |
 | **Partner portal** | A free sign-up form for local businesses. The request (with the business's consent) is sent to the TripMate team by email, and the team adds the business to the site. |
 
 > **Being honest:** festival events, the train timetable, the restaurants and the two food partners are real and sourced (see `data/` and `doc/PARTNERS.md`). Some activities, ready packages and their prices are still sample data that we are replacing with verified listings. The passport reward is not confirmed by partners yet.
@@ -61,7 +62,7 @@ TripMate is a transparent **rule-based recommendation model** that runs in the b
 
 ## How it is different
 
-Ask Abu Dhabi and general AI planners build city itineraries from published or web content; the official Liwa Festival and Liwa Sports Club apps run the festival itself. TripMate is focused on Al Dhafra, **puts local businesses first**, plans around real arrival times and budgets, and adds a **cross-business passport** and **partner portal** so value continues after the festival. Full note: [doc/EXISTING-SOLUTIONS.md](doc/EXISTING-SOLUTIONS.md).
+Ask Abu Dhabi and general AI planners build city itineraries from published or web content; the official Liwa Festival and Liwa Sports Club apps run the festival itself. TripMate is focused on Al Dhafra, **puts local businesses first**, plans around real arrival times and budgets, and adds a **cross-business passport** and **partner portal** so value continues after the festival. Full note: [doc/EXISTING-SOLUTIONS.md](doc/EXISTING-SOLUTIONS.md) · Slides, one competitor per slide: [doc/TripMate-vs-Competitors.pdf](doc/TripMate-vs-Competitors.pdf).
 
 ## User testing
 
@@ -69,6 +70,8 @@ Ask Abu Dhabi and general AI planners build city itineraries from published or w
 |---|---|---|---|
 | 1 | Student who also works | Has visited Al Dhafra 10+ times | [testing/tester-1.md](testing/tester-1.md) |
 | 2 | Potential first-time visitor | Planning a 2-day family trip for 4 | [testing/tester-2.md](testing/tester-2.md) |
+
+**What we changed after testing:** calmer beige questionnaire (Tester 2); real festival food partners and verified restaurants with booking buttons (Tester 1 asked for more restaurants and local businesses); booking links for events and the train. Full list: [testing/FINDINGS.md](testing/FINDINGS.md).
 
 How we run sessions: [testing/TESTING-GUIDE.md](testing/TESTING-GUIDE.md). Names are removed and consent is recorded, as the organisers require.
 

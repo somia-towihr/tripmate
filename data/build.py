@@ -37,3 +37,37 @@ if os.path.exists(idx):
         open(idx, "w", encoding="utf-8").write(new); print("embedded into index.html")
     else:
         print("index.html: markers not found, skipped")
+
+# ---- Chatbot knowledge base: chatbot/tripmate-knowledge.json ----
+kbf = os.path.join(here, "..", "chatbot", "tripmate-knowledge.json")
+if os.path.exists(kbf):
+    try:
+        kb = json.load(open(kbf, encoding="utf-8"))
+    except json.JSONDecodeError as e:
+        print(f"ERROR in chatbot/tripmate-knowledge.json: line {e.lineno}, column {e.colno}: {e.msg}"); sys.exit(1)
+    kerr, kids = [], set()
+    need = ["place", "opening_times", "activities", "locations", "facilities", "transportation", "accessibility", "faq"]
+    for s in need:
+        if s not in kb.get("sections", {}): kerr.append(f"missing section '{s}'")
+    for s, items in kb.get("sections", {}).items():
+        for e in items:
+            i = e.get("id", "?")
+            if i in kids: kerr.append(f"{s}: duplicate id {i}")
+            kids.add(i)
+            for k in ("en", "ar"):
+                if not (e.get("title") or {}).get(k): kerr.append(f"{i}: missing title.{k}")
+                if not (e.get("answer") or {}).get(k): kerr.append(f"{i}: missing answer.{k}")
+                if not (e.get("keywords") or {}).get(k): kerr.append(f"{i}: missing keywords.{k}")
+            if not (e.get("source") or {}).get("title"): kerr.append(f"{i}: missing source")
+            if not e.get("updated"): kerr.append(f"{i}: missing updated date")
+    if kerr:
+        print("KNOWLEDGE ERRORS:\n" + "\n".join(kerr)); sys.exit(1)
+    print("knowledge ok:", {s: len(v) for s, v in kb["sections"].items()})
+    if os.path.exists(idx):
+        h = open(idx, encoding="utf-8").read()
+        js = "window.TRIPMATE_KB_EMBED=" + json.dumps(kb, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/") + ";"
+        new, n = re.subn(r"/\*TRIPMATE_KB_START\*/.*?/\*TRIPMATE_KB_END\*/", lambda m: "/*TRIPMATE_KB_START*/" + js + "/*TRIPMATE_KB_END*/", h, flags=re.S)
+        if n == 1:
+            open(idx, "w", encoding="utf-8").write(new); print("knowledge embedded into index.html")
+        else:
+            print("index.html: knowledge markers not found, skipped")
