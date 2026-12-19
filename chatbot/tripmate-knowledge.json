@@ -1,0 +1,949 @@
+{
+  "_how_to_edit": {
+    "en": "Edit only the text inside quotes. Each item has: title, keywords (words visitors may type), answer, source (where the fact comes from) and updated (date you checked it). Never add a fact without a source. After editing, keep the commas and brackets as they are. Check the file at https://jsonlint.com if unsure.",
+    "ar": "عدّل النص داخل علامات التنصيص فقط. كل عنصر فيه: العنوان، الكلمات المفتاحية (كلمات قد يكتبها الزائر)، الجواب، المصدر (من وين المعلومة)، وتاريخ التحديث. لا تضف معلومة بدون مصدر. حافظ على الفواصل والأقواس كما هي، وتأكد من الملف على https://jsonlint.com إذا مو متأكد."
+  },
+  "meta": {
+    "name": "TripMate knowledge base",
+    "version": 1,
+    "updated": "2026-12-18",
+    "maintainer": "TripMate team",
+    "note": "Facts copied from TripMate's verified data (data/*.json) and the official sources listed in each item."
+  },
+  "sections": {
+    "place": [
+      {
+        "id": "about-festival",
+        "title": {
+          "en": "Liwa International Festival 2027",
+          "ar": "مهرجان ليوا الدولي 2027"
+        },
+        "keywords": {
+          "en": [
+            "festival",
+            "liwa festival",
+            "liwa international festival",
+            "about the festival"
+          ],
+          "ar": [
+            "مهرجان",
+            "مهرجان ليوا",
+            "عن المهرجان"
+          ]
+        },
+        "answer": {
+          "en": "A winter festival around Tal Moreeb in Liwa, with motorsport, heritage, Liwa Village and family activities. It runs from 11 December 2026 to 2 January 2027 and is organised by DCT Abu Dhabi with Liwa Sports Club and partners.",
+          "ar": "مهرجان شتوي حول تل مرعب في ليوا، فيه رياضة السيارات والتراث وقرية ليوا وأنشطة عائلية. من 11 ديسمبر 2026 إلى 2 يناير 2027، وتنظمه دائرة الثقافة والسياحة – أبوظبي مع نادي ليوا الرياضي وشركاء."
+        },
+        "source": {
+          "title": "Liwa International Festival 2027 to take place in Al Dhafra Region",
+          "url": "https://www.mediaoffice.abudhabi/en/arts-culture/under-the-patronage-of-hamdan-bin-zayed-liwa-international-festival-2027-liwa-2027-to-take-place-in-al-dhafra-region/"
+        },
+        "updated": "2026-12-18"
+      },
+      {
+        "id": "about-liwa-village",
+        "title": {
+          "en": "Liwa Village",
+          "ar": "قرية ليوا"
+        },
+        "keywords": {
+          "en": [
+            "liwa village",
+            "village",
+            "zones",
+            "rides",
+            "family",
+            "kids",
+            "children",
+            "ferris wheel",
+            "kid",
+            "kids activities",
+            "playground",
+            "games"
+          ],
+          "ar": [
+            "قرية ليوا",
+            "القرية",
+            "العاب",
+            "ألعاب",
+            "اطفال",
+            "أطفال",
+            "عائلة",
+            "العجلة",
+            "عيال",
+            "العيال",
+            "بزران",
+            "يهال",
+            "جهال",
+            "لعب",
+            "ملاهي"
+          ]
+        },
+        "answer": {
+          "en": "The festival's family hub next to Tal Moreeb. Six zones: Shams Liwa (Ferris wheel), Wanasa (young explorers), Meydan (team challenges, turbo karts), Souk (Emirati crafts, live shows, food), Adrenaline (rides) and Tahadi (maze, climbing). About 30 food options and 22 shops. Many rides cost extra. Under-16s must be with an adult; no pets.",
+          "ar": "المركز العائلي للمهرجان بجانب تل مرعب. ست مناطق: شمس ليوا (العجلة الدوّارة)، ووناسة (للأطفال)، والميدان (تحديات وتوربو كارت)، والسوق (حِرف إماراتية وعروض وأكل)، والأدرينالين (ألعاب)، والتحدي (متاهة وتسلق). نحو 30 خيار أكل و22 متجر. كثير من الألعاب برسوم إضافية. من هم دون 16 لازم مع شخص بالغ، ولا يُسمح بالحيوانات الأليفة."
+        },
+        "link": {
+          "label": {
+            "en": "Tickets",
+            "ar": "التذاكر"
+          },
+          "url": "https://abu-dhabi.platinumlist.net/ar/event-tickets/liwavillage"
+        },
+        "source": {
+          "title": "Liwa Village – Zones",
+          "url": "https://liwavillage.ae/ar/village/"
+        },
+        "updated": "2026-12-18"
+      },
+      {
+        "id": "about-tripmate",
+        "title": {
+          "en": "What is TripMate?",
+          "ar": "شو هو TripMate؟"
+        },
+        "keywords": {
+          "en": [
+            "tripmate",
+            "trip mate",
+            "this website",
+            "who are you"
+          ],
+          "ar": [
+            "تريب ميت",
+            "tripmate",
+            "مين انتم",
+            "من انتم"
+          ]
+        },
+        "answer": {
+          "en": "TripMate is a free bilingual trip planner for Al Dhafra and Liwa. It builds a day-by-day plan for your group and budget and puts local businesses first.",
+          "ar": "TripMate مخطط رحلات مجاني بالعربي والإنجليزي للظفرة وليوا. يسوي لك خطة يوم بيوم حسب مجموعتك وميزانيتك، ويقدّم المشاريع المحلية أولاً."
+        },
+        "action": "plan-1",
+        "source": {
+          "title": "TripMate",
+          "url": "https://somia-towihr.github.io/tripmate/"
+        },
+        "updated": "2026-12-18"
+      }
+    ],
+    "opening_times": [
+      {
+        "id": "hours-festival",
+        "title": {
+          "en": "Festival hours",
+          "ar": "أوقات المهرجان"
+        },
+        "keywords": {
+          "en": [
+            "festival",
+            "festival hours",
+            "festival open"
+          ],
+          "ar": [
+            "مهرجان",
+            "اوقات المهرجان",
+            "دوام المهرجان"
+          ]
+        },
+        "answer": {
+          "en": "Liwa International Festival: 11 Dec 2026 – 2 Jan 2027, 4:00 PM – 12:00 AM.",
+          "ar": "مهرجان ليوا الدولي: 11 ديسمبر 2026 – 2 يناير 2027، من 4:00 مساءً إلى 12:00 منتصف الليل."
+        },
+        "source": {
+          "title": "Liwa International Festival 2027 to take place in Al Dhafra Region",
+          "url": "https://www.mediaoffice.abudhabi/en/arts-culture/under-the-patronage-of-hamdan-bin-zayed-liwa-international-festival-2027-liwa-2027-to-take-place-in-al-dhafra-region/"
+        },
+        "updated": "2026-12-18"
+      },
+      {
+        "id": "hours-liwa-village",
+        "title": {
+          "en": "Liwa Village hours",
+          "ar": "أوقات قرية ليوا"
+        },
+        "keywords": {
+          "en": [
+            "liwa village",
+            "village hours",
+            "village open",
+            "tickets",
+            "ticket price"
+          ],
+          "ar": [
+            "قرية ليوا",
+            "اوقات القرية",
+            "دوام القرية",
+            "تذاكر",
+            "سعر التذكرة"
+          ]
+        },
+        "answer": {
+          "en": "Liwa Village: Sunday–Thursday 4 PM – 12 AM; Friday–Saturday 4 PM – 2 AM. Tickets: adult AED 25, child 4–10 AED 10, seniors 60+ AED 10, under 3 free, family (2 adults + 2 children) AED 65, People of Determination free.",
+          "ar": "قرية ليوا: الأحد–الخميس 4 مساءً – 12 منتصف الليل؛ الجمعة–السبت 4 مساءً – 2 فجراً. التذاكر: البالغ 25 درهم، الطفل 4–10 سنوات 10 دراهم، كبار السن 60+ 10 دراهم، أقل من 3 سنوات مجاناً، العائلة (2 بالغين + 2 أطفال) 65 درهم، أصحاب الهمم مجاناً."
+        },
+        "link": {
+          "label": {
+            "en": "Tickets",
+            "ar": "التذاكر"
+          },
+          "url": "https://abu-dhabi.platinumlist.net/ar/event-tickets/liwavillage"
+        },
+        "source": {
+          "title": "Liwa Village – Visit us & FAQ",
+          "url": "https://liwavillage.ae/ar/visit-us/"
+        },
+        "updated": "2026-12-18"
+      },
+      {
+        "id": "hours-nye",
+        "title": {
+          "en": "New Year's Eve concert",
+          "ar": "حفل ليلة رأس السنة"
+        },
+        "keywords": {
+          "en": [
+            "new year",
+            "nye",
+            "concert",
+            "31 december"
+          ],
+          "ar": [
+            "راس السنة",
+            "رأس السنة",
+            "حفل",
+            "حفلة",
+            "ماجد المهندس"
+          ]
+        },
+        "answer": {
+          "en": "New Year's Eve concert with Majid Al Mohandis and Hamad Al Ameri at Liwa Village on 31 December. Gates open 9 PM.",
+          "ar": "حفل ليلة رأس السنة مع ماجد المهندس وحمد العامري في قرية ليوا يوم 31 ديسمبر. فتح البوابات 9 مساءً."
+        },
+        "source": {
+          "title": "Liwa Village – official website",
+          "url": "https://liwavillage.ae/ar/"
+        },
+        "updated": "2026-12-18"
+      },
+      {
+        "id": "hours-al-dhafra-fort",
+        "title": {
+          "en": "Al Dhafra Fort museum hours",
+          "ar": "أوقات متحف حصن الظفرة"
+        },
+        "keywords": {
+          "en": [
+            "al dhafra fort",
+            "fort museum",
+            "museum"
+          ],
+          "ar": [
+            "حصن الظفرة",
+            "متحف الظفرة",
+            "متحف"
+          ]
+        },
+        "answer": {
+          "en": "Al Dhafra Fort (museum), Sayh Al Surra: daily 9 am – 2:30 pm; Friday 9 am – 12 pm.",
+          "ar": "حصن الظفرة (متحف)، صيح السرّة: يومياً 9 صباحاً – 2:30 ظهراً؛ الجمعة 9 – 12 ظهراً."
+        },
+        "source": {
+          "title": "Al Dhafra Fort",
+          "url": "https://abudhabiculture.ae/en/Cultural-Sites/Museums/Al-Dhafra-Fort"
+        },
+        "updated": "2026-12-18"
+      },
+      {
+        "id": "hours-liwa-forts",
+        "title": {
+          "en": "Liwa forts during the festival",
+          "ar": "قلاع ليوا خلال المهرجان"
+        },
+        "keywords": {
+          "en": [
+            "fort hours",
+            "forts",
+            "mezairaa fort",
+            "khanour",
+            "dhafeer",
+            "al meel",
+            "yabana"
+          ],
+          "ar": [
+            "القلاع",
+            "قلعة",
+            "حصن المزيرعة",
+            "خنور",
+            "ظفير",
+            "الميل",
+            "اليبانة"
+          ]
+        },
+        "answer": {
+          "en": "Mezaira'a, Khanour, Dhafeer, Al Meel and Al Yabana forts host heritage, crafts, retail and dining activities during Liwa 2027. Opening hours are not published yet.",
+          "ar": "حصون المزيرعة وخنور وظفير والميل واليبانة فيها أنشطة تراثية وحِرف وتسوق وأكل خلال ليوا 2027. أوقات الدوام لم تُنشر بعد."
+        },
+        "source": {
+          "title": "Abu Dhabi's Liwa festival returns on December 11; official app to be launched",
+          "url": "https://www.khaleejtimes.com/travel/uae-attractions/abu-dhabi-liwa-international-festival-2026-start-official-app"
+        },
+        "updated": "2026-12-18"
+      }
+    ],
+    "activities": [
+      {
+        "id": "act-overview",
+        "title": {
+          "en": "What can I do here?",
+          "ar": "وش أسوي هنا؟"
+        },
+        "keywords": {
+          "en": [
+            "what can i do",
+            "things to do",
+            "activities",
+            "what to do"
+          ],
+          "ar": [
+            "وش اسوي",
+            "شو اسوي",
+            "وش أسوي",
+            "انشطة",
+            "أنشطة",
+            "فعاليات",
+            "شو في"
+          ]
+        },
+        "answer": {
+          "en": "In Liwa you can: visit Liwa Village (rides, crafts, food), watch festival races and shows at Tal Moreeb, see Tal Moreeb dune at sunset, and explore heritage forts. Ask me about any of them, or let TripMate plan your day.",
+          "ar": "في ليوا تقدر: تزور قرية ليوا (ألعاب، حِرف، أكل)، تتابع سباقات وعروض المهرجان في تل مرعب، تشوف تل مرعب وقت الغروب، وتزور الحصون التراثية. اسألني عن أي واحد منها، أو خلّ TripMate يخطط يومك."
+        },
+        "action": "plan-1",
+        "source": {
+          "title": "Liwa International Festival 2027 to take place in Al Dhafra Region",
+          "url": "https://www.mediaoffice.abudhabi/en/arts-culture/under-the-patronage-of-hamdan-bin-zayed-liwa-international-festival-2027-liwa-2027-to-take-place-in-al-dhafra-region/"
+        },
+        "updated": "2026-12-18"
+      },
+      {
+        "id": "act-events",
+        "title": {
+          "en": "Festival events and dates",
+          "ar": "فعاليات المهرجان ومواعيدها"
+        },
+        "keywords": {
+          "en": [
+            "events",
+            "races",
+            "race",
+            "shows",
+            "schedule",
+            "programme",
+            "drift",
+            "nitro",
+            "falcon",
+            "camel"
+          ],
+          "ar": [
+            "فعاليات",
+            "سباق",
+            "سباقات",
+            "عروض",
+            "جدول",
+            "برنامج",
+            "درفت",
+            "نيترو",
+            "صقور",
+            "هجن"
+          ]
+        },
+        "answer": {
+          "en": "Festival events (11 Dec 2026 – 2 Jan 2027):\n• Freestyle Display: 11 Dec–12 Dec, 21 Dec–22 Dec\n• Match Day Live on Tour (with Etihad Airways): 12 Dec\n• Motorbike Drag Race: 13 Dec\n• Falcon Race: 14 Dec–16 Dec\n• Sand Freestyle Display: 18 Dec–19 Dec, 27 Dec–28 Dec\n• Liwa Sign Climb Challenge: 19 Dec\n• Nitro Circus 2.0 at Liwa: 19 Dec–20 Dec\n• Liwa UTV Track: 20 Dec\n• Cycling race: 21 Dec\n• Traditional Pigeon Race: 22 Dec–23 Dec\n• Liwa Festival Community Run: 23 Dec\n• Liwa Burnout Challenge: 24 Dec\n• Padel tournament: 24 Dec–25 Dec\n• Liwa Drift: 25 Dec–26 Dec\n• Nitro Circus Crossover at Liwa: 26 Dec–27 Dec\n• Fitness tour: 29 Dec\n• Tal Moreeb Car Championship – finale: 30 Dec–2 Jan\n• New Year's Eve concert: Majid Al Mohandis & Hamad Al Ameri: 31 Dec",
+          "ar": "فعاليات المهرجان (11 ديسمبر 2026 – 2 يناير 2027):\n• عرض الفري ستايل: 11 ديسمبر–12 ديسمبر, 21 ديسمبر–22 ديسمبر\n• يوم المباراة مباشر – جولة (مع الاتحاد للطيران): 12 ديسمبر\n• سباق تسارع الدراجات النارية: 13 ديسمبر\n• سباق الصقور: 14 ديسمبر–16 ديسمبر\n• عرض الفري ستايل على الرمال: 18 ديسمبر–19 ديسمبر, 27 ديسمبر–28 ديسمبر\n• تحدي تسلق لافتة ليوا: 19 ديسمبر\n• نيترو سيركس 2.0 في ليوا: 19 ديسمبر–20 ديسمبر\n• مضمار ليوا للمركبات الرملية (UTV): 20 ديسمبر\n• سباق الدراجات الهوائية: 21 ديسمبر\n• سباق الحمام التقليدي: 22 ديسمبر–23 ديسمبر\n• الجري المجتمعي لمهرجان ليوا: 23 ديسمبر\n• تحدي ليوا للتفحيط: 24 ديسمبر\n• بطولة البادل: 24 ديسمبر–25 ديسمبر\n• ليوا دريفت: 25 ديسمبر–26 ديسمبر\n• نيترو سيركس كروس أوفر في ليوا: 26 ديسمبر–27 ديسمبر\n• جولة اللياقة البدنية: 29 ديسمبر\n• بطولة تل مرعب للسيارات – الختام: 30 ديسمبر–2 يناير\n• حفل ليلة رأس السنة: ماجد المهندس وحمد العامري: 31 ديسمبر"
+        },
+        "source": {
+          "title": "Liwa International Festival 2027 to take place in Al Dhafra Region",
+          "url": "https://www.mediaoffice.abudhabi/en/arts-culture/under-the-patronage-of-hamdan-bin-zayed-liwa-international-festival-2027-liwa-2027-to-take-place-in-al-dhafra-region/"
+        },
+        "updated": "2026-12-18"
+      },
+      {
+        "id": "act-tal-moreeb",
+        "title": {
+          "en": "Tal Moreeb dune",
+          "ar": "تل مرعب"
+        },
+        "keywords": {
+          "en": [
+            "tal moreeb",
+            "moreeb",
+            "dune",
+            "sunset",
+            "climb"
+          ],
+          "ar": [
+            "تل مرعب",
+            "مرعب",
+            "الكثبان",
+            "الطعس",
+            "الغروب"
+          ]
+        },
+        "answer": {
+          "en": "One of the UAE's tallest dunes, over 300 m with a 50-degree slope. Open all year by a paved road to its base. Climbing on foot is strenuous; many visitors stop partway. Best light at sunrise and sunset.",
+          "ar": "من أعلى الكثبان في الإمارات، أكثر من 300 م وبميلان 50 درجة. مفتوح طول السنة بطريق معبّد لين أسفله. الطلوع مشي متعب، وكثير يوقفون بالنص. أحلى وقت الشروق والغروب."
+        },
+        "source": {
+          "title": "Tel Moreeb",
+          "url": "https://visitabudhabi.ae/en/things-to-do/nature-and-wildlife/natural-wonders/tel-moreeb"
+        },
+        "updated": "2026-12-18"
+      },
+      {
+        "id": "act-passport",
+        "title": {
+          "en": "Dhafra Passport",
+          "ar": "جواز الظفرة"
+        },
+        "keywords": {
+          "en": [
+            "passport",
+            "stamp",
+            "stamps",
+            "reward"
+          ],
+          "ar": [
+            "جواز",
+            "ختم",
+            "اختام",
+            "أختام",
+            "مكافأة"
+          ]
+        },
+        "answer": {
+          "en": "Collect stamps at TripMate partner businesses with the Dhafra Passport: scan the QR code at their counter.",
+          "ar": "اجمع الأختام من شركاء TripMate مع جواز الظفرة: امسح رمز QR عند الكاونتر."
+        },
+        "action": "beyond",
+        "source": {
+          "title": "TripMate",
+          "url": "https://somia-towihr.github.io/tripmate/"
+        },
+        "updated": "2026-12-18"
+      }
+    ],
+    "locations": [
+      {
+        "id": "loc-festival",
+        "title": {
+          "en": "Where is the festival?",
+          "ar": "وين المهرجان؟"
+        },
+        "keywords": {
+          "en": [
+            "festival location",
+            "map",
+            "directions",
+            "address",
+            "where is the festival",
+            "where is liwa village",
+            "tal moreeb location"
+          ],
+          "ar": [
+            "خريطة",
+            "لوكيشن",
+            "عنوان",
+            "وين المهرجان",
+            "وين قرية ليوا",
+            "موقع المهرجان"
+          ]
+        },
+        "answer": {
+          "en": "The festival and Liwa Village are at Tal Moreeb, Liwa, in Al Dhafra – about two and a half hours by car south of Abu Dhabi city, on a paved road.",
+          "ar": "المهرجان وقرية ليوا في تل مرعب، ليوا، منطقة الظفرة – تقريباً ساعتين ونص بالسيارة جنوب مدينة أبوظبي، بطريق معبّد."
+        },
+        "link": {
+          "label": {
+            "en": "Open map",
+            "ar": "افتح الخريطة"
+          },
+          "url": "https://www.google.com/maps/search/?api=1&query=Tal+Moreeb+Liwa"
+        },
+        "source": {
+          "title": "Tel Moreeb",
+          "url": "https://visitabudhabi.ae/en/things-to-do/nature-and-wildlife/natural-wonders/tel-moreeb"
+        },
+        "updated": "2026-12-18"
+      },
+      {
+        "id": "loc-mezairaa",
+        "title": {
+          "en": "Mezaira'a",
+          "ar": "المزيرعة"
+        },
+        "keywords": {
+          "en": [
+            "mezairaa",
+            "mezaira'a",
+            "town",
+            "city centre"
+          ],
+          "ar": [
+            "المزيرعة",
+            "مزيرعة"
+          ]
+        },
+        "answer": {
+          "en": "Mezaira'a is the main town in Liwa, with Liwa Hotel, Western Hotel Liwa and Mezaira'a Fort.",
+          "ar": "المزيرعة هي البلدة الرئيسية في ليوا، وفيها فندق ليوا وفندق ويسترن ليوا وحصن المزيرعة."
+        },
+        "source": {
+          "title": "Liwa Hotel Abu Dhabi",
+          "url": "https://uk.hotels.com/ho2040805760/liwa-hotel-abu-dhabi-mezaira-a-united-arab-emirates"
+        },
+        "updated": "2026-12-18"
+      }
+    ],
+    "facilities": [
+      {
+        "id": "fac-restaurants",
+        "title": {
+          "en": "Restaurants",
+          "ar": "المطاعم"
+        },
+        "keywords": {
+          "en": [
+            "eat",
+            "food",
+            "restaurant",
+            "restaurants",
+            "lunch",
+            "dinner",
+            "breakfast",
+            "hungry",
+            "coffee"
+          ],
+          "ar": [
+            "اكل",
+            "أكل",
+            "آكل",
+            "مطعم",
+            "مطاعم",
+            "غدا",
+            "غداء",
+            "عشا",
+            "عشاء",
+            "فطور",
+            "ريوق",
+            "جوعان",
+            "قهوة"
+          ]
+        },
+        "answer": {
+          "en": "Food at the festival: The Chef Box (breakfast and home-style dishes, call +971 55 374 0809) and Rqaq House (Emirati breakfast), plus about 30 food options in Liwa Village.\nIn Mezaira'a: Green Liwa Oasis Restaurant and Wheeda Restaurant at Liwa Hotel (+971 2 894 8000).\nIn the desert: Ghadeer, Amanie, Al Falaj and Suhail at Qasr Al Sarab – non-hotel guests must reserve.",
+          "ar": "الأكل في المهرجان: ذا شيف بوكس (ريوق وأطباق شعبية، اتصال +971 55 374 0809) ورقاق هاوس (فطور إماراتي)، ونحو 30 خيار أكل في قرية ليوا.\nفي المزيرعة: مطعم واحة ليوا الخضراء ومطعم وهيدة في فندق ليوا (+971 2 894 8000).\nفي الصحراء: غدير وأماني والفلج وسهيل في قصر السراب – غير النزلاء لازم يحجزون."
+        },
+        "link": {
+          "label": {
+            "en": "Book Qasr Al Sarab",
+            "ar": "احجز قصر السراب"
+          },
+          "url": "https://www.anantara.com/en/qasr-al-sarab-abu-dhabi/restaurants"
+        },
+        "source": {
+          "title": "Qasr Al Sarab – Dining",
+          "url": "https://www.anantara.com/en/qasr-al-sarab-abu-dhabi/restaurants"
+        },
+        "updated": "2026-12-18"
+      },
+      {
+        "id": "fac-hotels",
+        "title": {
+          "en": "Places to stay",
+          "ar": "أماكن الإقامة"
+        },
+        "keywords": {
+          "en": [
+            "stay",
+            "hotel",
+            "hotels",
+            "sleep",
+            "resort",
+            "accommodation",
+            "room"
+          ],
+          "ar": [
+            "فندق",
+            "فنادق",
+            "سكن",
+            "اسكن",
+            "أسكن",
+            "مبيت",
+            "منتجع",
+            "غرفة",
+            "انام"
+          ]
+        },
+        "answer": {
+          "en": "Hotels: Qasr Al Sarab Desert Resort (Liwa desert), Liwa Hotel and Western Hotel Liwa (Mezaira'a), Bab Al Nojoum Bateen Liwa (Tal Murib Road), and Aldhafra Resort (Madinat Zayed, about 50 minutes' drive to Mezaira'a). Room prices are not in our data – please check with the hotel.",
+          "ar": "الفنادق: منتجع قصر السراب (صحراء ليوا)، فندق ليوا وفندق ويسترن ليوا (المزيرعة)، باب النجوم بطين ليوا (طريق تل مرعب)، ومنتجع الظفرة (مدينة زايد، تقريباً 50 دقيقة بالسيارة للمزيرعة). أسعار الغرف غير موجودة في بياناتنا – تواصل مع الفندق."
+        },
+        "source": {
+          "title": "Liwa Hotel Abu Dhabi",
+          "url": "https://uk.hotels.com/ho2040805760/liwa-hotel-abu-dhabi-mezaira-a-united-arab-emirates"
+        },
+        "updated": "2026-12-18"
+      },
+      {
+        "id": "fac-camping",
+        "title": {
+          "en": "Camping and RV",
+          "ar": "التخييم والكرفانات"
+        },
+        "keywords": {
+          "en": [
+            "camp",
+            "camping",
+            "rv",
+            "caravan",
+            "tent"
+          ],
+          "ar": [
+            "تخييم",
+            "كشته",
+            "كشتة",
+            "كرفان",
+            "خيمة",
+            "مخيم"
+          ]
+        },
+        "answer": {
+          "en": "Camping and RV spaces at the festival are booked through the official Liwa Festival app.",
+          "ar": "مواقع التخييم والكرفانات في المهرجان تُحجز من التطبيق الرسمي لمهرجان ليوا."
+        },
+        "source": {
+          "title": "Abu Dhabi's Liwa festival returns on December 11; official app to be launched",
+          "url": "https://www.khaleejtimes.com/travel/uae-attractions/abu-dhabi-liwa-international-festival-2026-start-official-app"
+        },
+        "updated": "2026-12-18"
+      },
+      {
+        "id": "fac-shops",
+        "title": {
+          "en": "Shops and crafts",
+          "ar": "المحلات والحِرف"
+        },
+        "keywords": {
+          "en": [
+            "shop",
+            "shops",
+            "shopping",
+            "souk",
+            "buy",
+            "crafts"
+          ],
+          "ar": [
+            "محلات",
+            "سوق",
+            "تسوق",
+            "اشتري",
+            "حرف",
+            "حِرف"
+          ]
+        },
+        "answer": {
+          "en": "Liwa Village has about 22 shops and a Souk zone with Emirati crafts. Dhafeer, Al Meel and Al Yabana forts host retail activities during the festival.",
+          "ar": "قرية ليوا فيها نحو 22 متجر ومنطقة السوق بحِرف إماراتية. وحصون ظفير والميل واليبانة فيها أنشطة تسوق خلال المهرجان."
+        },
+        "source": {
+          "title": "Liwa Village – Visit us & FAQ",
+          "url": "https://liwavillage.ae/ar/visit-us/"
+        },
+        "updated": "2026-12-18"
+      }
+    ],
+    "transportation": [
+      {
+        "id": "tr-train",
+        "title": {
+          "en": "Etihad Rail to Liwa",
+          "ar": "قطار الاتحاد إلى ليوا"
+        },
+        "keywords": {
+          "en": [
+            "train",
+            "rail",
+            "etihad rail",
+            "station"
+          ],
+          "ar": [
+            "قطار",
+            "القطار",
+            "الاتحاد للقطارات",
+            "محطة"
+          ]
+        },
+        "answer": {
+          "en": "Liwa station opened on 30 Nov 2026. Abu Dhabi (Mohamed bin Zayed City station) to Liwa takes 1 h 20 min, stopping at Madinat Zayed. During the festival 8 trains a day run, 4 each way. Fares vary with demand.",
+          "ar": "محطة ليوا افتُتحت في 30 نوفمبر 2026. من أبوظبي (محطة مدينة محمد بن زايد) إلى ليوا ساعة و20 دقيقة مع توقف في مدينة زايد. خلال المهرجان 8 رحلات يومياً، 4 في كل اتجاه. الأسعار تتغير حسب الطلب."
+        },
+        "link": {
+          "label": {
+            "en": "Etihad Rail",
+            "ar": "قطار الاتحاد"
+          },
+          "url": "https://www.etihadrail.ae"
+        },
+        "source": {
+          "title": "Etihad Rail to Liwa and Madinat Zayed: ticket prices, train times and how to book",
+          "url": "https://gulfnews.com/uae/transport/etihad-rail-liwa-madinat-zayed-ticket-prices-train-times-1.500765486"
+        },
+        "updated": "2026-12-18"
+      },
+      {
+        "id": "tr-car",
+        "title": {
+          "en": "By car",
+          "ar": "بالسيارة"
+        },
+        "keywords": {
+          "en": [
+            "car",
+            "drive",
+            "driving",
+            "road",
+            "parking"
+          ],
+          "ar": [
+            "سيارة",
+            "سياره",
+            "سواقة",
+            "طريق",
+            "باركن",
+            "مواقف"
+          ]
+        },
+        "answer": {
+          "en": "By car, Tal Moreeb is about two and a half hours south of Abu Dhabi city, with a paved road to the dune's base. Parking details for the festival are not published in our data.",
+          "ar": "بالسيارة، تل مرعب تقريباً ساعتين ونص جنوب مدينة أبوظبي، بطريق معبّد لين أسفل التل. تفاصيل المواقف في المهرجان غير منشورة في بياناتنا."
+        },
+        "source": {
+          "title": "Tel Moreeb",
+          "url": "https://visitabudhabi.ae/en/things-to-do/nature-and-wildlife/natural-wonders/tel-moreeb"
+        },
+        "updated": "2026-12-18"
+      }
+    ],
+    "accessibility": [
+      {
+        "id": "acc-general",
+        "title": {
+          "en": "Accessibility",
+          "ar": "سهولة الوصول"
+        },
+        "keywords": {
+          "en": [
+            "wheelchair",
+            "accessible",
+            "accessibility",
+            "disability",
+            "disabled",
+            "stroller",
+            "elderly",
+            "seniors",
+            "walking"
+          ],
+          "ar": [
+            "كرسي متحرك",
+            "اصحاب الهمم",
+            "أصحاب الهمم",
+            "اعاقة",
+            "إعاقة",
+            "كبار السن",
+            "عربية اطفال",
+            "المشي"
+          ]
+        },
+        "answer": {
+          "en": "People of Determination enter Liwa Village for free. We don't have confirmed details yet on wheelchair access or accessible parking at the festival site. Climbing Tal Moreeb on foot is strenuous. In TripMate's planner you can add a note such as \"walking is hard\" and the plan will flag stops with floor seating.",
+          "ar": "أصحاب الهمم يدخلون قرية ليوا مجاناً. ما عندنا تفاصيل مؤكدة للحين عن دخول الكراسي المتحركة أو المواقف المخصصة في موقع المهرجان. طلوع تل مرعب مشي متعب. في مخطط TripMate تقدر تكتب ملاحظة مثل \"المشي صعب\" والخطة تنبهك على الأماكن اللي جلستها أرضية."
+        },
+        "action": "plan-1",
+        "source": {
+          "title": "Liwa Village – Visit us & FAQ",
+          "url": "https://liwavillage.ae/ar/visit-us/"
+        },
+        "updated": "2026-12-18"
+      }
+    ],
+    "faq": [
+      {
+        "id": "faq-free",
+        "title": {
+          "en": "Is TripMate free?",
+          "ar": "هل TripMate مجاني؟"
+        },
+        "keywords": {
+          "en": [
+            "free",
+            "cost",
+            "pay",
+            "price of tripmate"
+          ],
+          "ar": [
+            "مجاني",
+            "ببلاش",
+            "ادفع",
+            "أدفع",
+            "رسوم"
+          ]
+        },
+        "answer": {
+          "en": "Yes. TripMate is free to use, with or without an account.",
+          "ar": "نعم، TripMate مجاني، بحساب أو بدون."
+        },
+        "source": {
+          "title": "TripMate",
+          "url": "https://somia-towihr.github.io/tripmate/"
+        },
+        "updated": "2026-12-18"
+      },
+      {
+        "id": "faq-booking",
+        "title": {
+          "en": "Can I book through TripMate?",
+          "ar": "أقدر أحجز من TripMate؟"
+        },
+        "keywords": {
+          "en": [
+            "book",
+            "booking",
+            "reserve",
+            "tickets",
+            "buy tickets"
+          ],
+          "ar": [
+            "حجز",
+            "احجز",
+            "أحجز",
+            "تذاكر",
+            "تذكرة"
+          ]
+        },
+        "answer": {
+          "en": "TripMate doesn't take payments. Booking buttons open the official or partner pages (for example Liwa Village tickets, Etihad Rail, Qasr Al Sarab).",
+          "ar": "TripMate ما يستقبل مدفوعات. أزرار الحجز تفتح الصفحات الرسمية أو صفحات الشركاء (مثل تذاكر قرية ليوا، قطار الاتحاد، قصر السراب)."
+        },
+        "source": {
+          "title": "TripMate",
+          "url": "https://somia-towihr.github.io/tripmate/"
+        },
+        "updated": "2026-12-18"
+      },
+      {
+        "id": "faq-account",
+        "title": {
+          "en": "Do I need an account?",
+          "ar": "أحتاج حساب؟"
+        },
+        "keywords": {
+          "en": [
+            "account",
+            "sign in",
+            "login",
+            "register",
+            "sign up"
+          ],
+          "ar": [
+            "حساب",
+            "تسجيل",
+            "دخول",
+            "اشتراك"
+          ]
+        },
+        "answer": {
+          "en": "No. You can plan as a guest. With an account you can save trips and favourites and come back to them on your phone.",
+          "ar": "لا، تقدر تخطط كضيف. ومع الحساب تقدر تحفظ رحلاتك ومفضلتك وترجع لها من جوالك."
+        },
+        "action": "signin",
+        "source": {
+          "title": "TripMate",
+          "url": "https://somia-towihr.github.io/tripmate/"
+        },
+        "updated": "2026-12-18"
+      },
+      {
+        "id": "faq-business",
+        "title": {
+          "en": "I own a local business. Can I join?",
+          "ar": "عندي مشروع محلي، أقدر أنضم؟"
+        },
+        "keywords": {
+          "en": [
+            "business",
+            "partner",
+            "join",
+            "my shop",
+            "list my"
+          ],
+          "ar": [
+            "مشروع",
+            "شريك",
+            "انضم",
+            "أنضم",
+            "محلي"
+          ]
+        },
+        "answer": {
+          "en": "Yes, joining is free. Send your details through the partner form and the TripMate team will add you after your written consent.",
+          "ar": "أكيد، الانضمام مجاني. أرسل بياناتك من نموذج الشركاء، وفريق TripMate يضيفك بعد موافقتك المكتوبة."
+        },
+        "action": "partner",
+        "source": {
+          "title": "TripMate",
+          "url": "https://somia-towihr.github.io/tripmate/"
+        },
+        "updated": "2026-12-18"
+      },
+      {
+        "id": "faq-plan",
+        "title": {
+          "en": "How do I plan my visit?",
+          "ar": "كيف أخطط زيارتي؟"
+        },
+        "keywords": {
+          "en": [
+            "plan",
+            "planning",
+            "itinerary",
+            "trip",
+            "budget",
+            "days"
+          ],
+          "ar": [
+            "خطة",
+            "خطط",
+            "رحلة",
+            "ميزانية",
+            "ايام",
+            "أيام",
+            "جدول رحلتي"
+          ]
+        },
+        "answer": {
+          "en": "Answer 8 short questions (group, ages, days, budget, interests) and TripMate builds a day-by-day plan with costs, drive times and local businesses.",
+          "ar": "جاوب 8 أسئلة قصيرة (المجموعة، الأعمار، الأيام، الميزانية، الاهتمامات) وTripMate يسوي لك خطة يوم بيوم مع التكلفة ومسافات السواقة والمشاريع المحلية."
+        },
+        "action": "plan-1",
+        "source": {
+          "title": "TripMate",
+          "url": "https://somia-towihr.github.io/tripmate/"
+        },
+        "updated": "2026-12-18"
+      }
+    ]
+  }
+}
